@@ -30,18 +30,21 @@ This should output some information about version of gradle you are using.
 ### Eclipsify your application
 
 Move into the mifosng-data directory.
+
 Execute the following:
 `gradle clean cleanEclipse eclipse`
 when this finishes do 
 `gradle clean build uploadArchives`
 
 Move into the mifosng-provider directory.
+
 Execute the following:
 `gradle clean cleanEclipse eclipse`
 when this finishes do 
 `gradle clean war`
 
 Move into the mifosng-individual-lending-app directory.
+
 Execute the following:
 `gradle clean cleanEclipse eclipse`
 when this finishes do 
