@@ -51,3 +51,20 @@ when this finishes do
 `gradle clean war`
 
 Note: `gradle tasks` shows all tasks that can be executed in each directory.
+
+### Import projects source into eclilse
+
+Create a new directory for your eclipse workspace. e.g. c:/dev/eclipse-workspaces/mifosx-github
+
+Start up Eclipse (assuming its already installed)
+
+Use the workspace directory you just created.
+
+When opened, in the package explorer of the java perspective, right-click->import->General->Existing projects into workspace. In the dialog that opens, For select root directory option, browse to and select mifosx directory that was cloned e.g. c:/dev/githubrepos/mifosx
+
+This show pick up on the three projects you just 'eclipsified' in last step. Click Finish to import projects into workspace. All projects should compile correctly.
+
+You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java-Compiler->Errors/Warnings
+
+In the Potential programming problems section choose 'ignore' for 'Serializable class without serialVersionUID:' option.
+
