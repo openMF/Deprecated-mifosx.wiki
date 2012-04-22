@@ -29,24 +29,27 @@ This should output some information about version of gradle you are using.
 
 ### Eclipsify your application
 
-Move into the mifosng-data directory.
+* Move into the mifosng-data directory.
 
 Execute the following:
 `gradle clean cleanEclipse eclipse`
+
 when this finishes do 
 `gradle clean build uploadArchives`
 
-Move into the mifosng-provider directory.
+* Move into the mifosng-provider directory.
 
 Execute the following:
 `gradle clean cleanEclipse eclipse`
+
 when this finishes do 
 `gradle clean war`
 
-Move into the mifosng-individual-lending-app directory.
+* Move into the mifosng-individual-lending-app directory.
 
 Execute the following:
 `gradle clean cleanEclipse eclipse`
+
 when this finishes do 
 `gradle clean war`
 
@@ -60,11 +63,11 @@ Start up Eclipse (assuming its already installed)
 
 Use the workspace directory you just created.
 
-When opened, in the package explorer of the java perspective, right-click->import->General->Existing projects into workspace. In the dialog that opens, For select root directory option, browse to and select mifosx directory that was cloned e.g. c:/dev/githubrepos/mifosx
+When opened, in the package explorer of the java perspective, right-click->import->General->Existing projects into workspace. In the dialog that opens, specify the root directory option by browsing to and selecting the mifosx directory that was cloned e.g. c:/dev/githubrepos/mifosx
 
 This show pick up on the three projects you just 'eclipsified' in last step. Click Finish to import projects into workspace. All projects should compile correctly.
 
-You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java-Compiler->Errors/Warnings
+You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java->Compiler->Errors/Warnings
 
 In the Potential programming problems section choose 'ignore' for 'Serializable class without serialVersionUID:' option.
 
