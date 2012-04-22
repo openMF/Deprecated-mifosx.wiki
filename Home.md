@@ -14,6 +14,7 @@ You should have a directory structure like the following:
 
 mifosx:
   - mifosng-data
+  - mifosng-db
   - mifosng-individual-lending-app
   - mifosng-provider
 
@@ -55,7 +56,7 @@ when this finishes do
 
 Note: `gradle tasks` shows all tasks that can be executed in each directory.
 
-### Import projects source into eclilse
+### Import projects source into eclipse
 
 Create a new directory for your eclipse workspace. e.g. c:/dev/eclipse-workspaces/mifosx-github
 
@@ -71,3 +72,13 @@ You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences-
 
 In the Potential programming problems section choose 'ignore' for 'Serializable class without serialVersionUID:' option.
 
+### Database setup
+Assuming you already have a version of MySql installed. To get started quickly you can just setup the latest demo database.
+
+Create schema/database named mifosngprovider.
+
+`create database mifosngprovider`
+
+Then apply file; mifosng-db/latest_demo_dump.sql to this database;
+
+`mysql -u[user] -p[password] mifosngprovider < mifosng-db/latest_demo_dump.sql` 
