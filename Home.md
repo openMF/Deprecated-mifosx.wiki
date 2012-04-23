@@ -18,6 +18,13 @@ mifosx:
   - mifosng-individual-lending-app
   - mifosng-provider
 
+When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
+
+`git remote add upstream git@github.com:keithwoodlock/mifosx.git`
+`git fetch upstream`
+
+Read more about this at http://help.github.com/fork-a-repo/
+
 ### Latest version of Gradle is installed
 
 Download gradle from www.gradle.org, be sure to following instructions for installation at http://gradle.org/docs/current/userguide/installation.html
