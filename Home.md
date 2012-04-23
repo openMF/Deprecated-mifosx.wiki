@@ -44,7 +44,7 @@ This should output some information about version of gradle you are using.
 
 `JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
 
-**Note:** Do not put any remote debuggin JVM parameters into JAVA_OPTS, Setting up remote debugging for both provider and individual lending app through gradle and eclipse will be documented later.
+**Note:** Do not put any remote debugging JVM parameters into JAVA_OPTS, Setting up remote debugging for both provider and individual lending app through gradle and eclipse will be documented later.
 
 ### Eclipsify your application
 
