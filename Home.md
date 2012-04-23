@@ -100,3 +100,15 @@ Create schema/database named mifosngprovider.
 Then apply file; mifosng-db/latest_demo_dump.sql to this database;
 
 `mysql -u[user] -p[password] mifosngprovider < mifosng-db/latest_demo_dump.sql` 
+
+### Launching mifosx from command line.
+
+**Note:** When launching the application from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
+
+Open up two terminals or command prompts.
+
+On the first, move into the mifosng-provider directory and execute `gradle clean tomcatRunWar`
+
+On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
+
+The application should be available at: http://localhost:8080/mifosng-individual-lending-app/
