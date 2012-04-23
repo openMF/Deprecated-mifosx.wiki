@@ -36,13 +36,15 @@ Test gradle installation:
 
 This should output some information about version of gradle you are using.
 
-Important environment variables of interest:
+**Important environment variables of interest:**
 
 `GRADLE_HOME e.g. C:\dev\gradle-1.0-rc-1`
 
 `JAVA_HOME e.g. C:\dev\java\jdk6_u30`
 
 `JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
+
+**Note:** Do not put any remote debuggin JVM parameters into JAVA_OPTS, Setting up remote debugging for both provider and individual lending app through gradle and eclipse will be documented later.
 
 ### Eclipsify your application
 
