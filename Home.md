@@ -36,6 +36,14 @@ Test gradle installation:
 
 This should output some information about version of gradle you are using.
 
+Important environment variables of interest:
+
+`GRADLE_HOME e.g. C:\dev\gradle-1.0-rc-1`
+
+`JAVA_HOME e.g. C:\dev\java\jdk6_u30`
+
+`JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
+
 ### Eclipsify your application
 
 * Move into the mifosng-data directory.
