@@ -10,6 +10,9 @@ Create a directory in which you want the cloned project to exist within: e.g. in
 
 `git clone [fork repository url]`
 
+For example:
+`git@github.com:USERNAME/mifosx.git`
+
 You should have a directory structure like the following:
 
 mifosx:
