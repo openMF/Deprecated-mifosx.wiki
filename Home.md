@@ -114,6 +114,8 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-The application should be available at: [http://localhost:8080/mifosng-individual-lending-app/](http://localhost:8080/mifosng-individual-lending-app/)
+**Note:** if you get the _java.net.BindException: Address already in use <null>:8080_ exception whilst running the second command above, you may need to kill the process which is already using 8080 (`netstat -aon | grep 8080`).
+
+If all has gone well, the application should be available at: [http://localhost:8080/mifosng-individual-lending-app/](http://localhost:8080/mifosng-individual-lending-app/)
 
 You should be able to log in with Username: **super1** and Password: **demo** at the login screen.
