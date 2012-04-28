@@ -114,4 +114,4 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-The application should be available at: http://localhost:8080/mifosng-individual-lending-app/
+The application should be available at: [http://localhost:8080/mifosng-individual-lending-app/](http://localhost:8080/mifosng-individual-lending-app/)
