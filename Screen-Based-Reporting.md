@@ -12,20 +12,23 @@ Terminology Note: Mifos X = Mifos NG = Mifos Individual Lending
 
 It's one way of making the majority of reporting needs available quickly and cheaply.  
 
-User point of view: a person picks a report from a drop down list, inputs any parameters required and clicks Run.  The results are displayed in a "generic table" way with generic paging, searching and export functionality.  The best way is to see an example of it running 
-http://ec2-176-34-174-133.eu-west-1.compute.amazonaws.com:8080/mifosng-individual-lending-app 
-username: super1 
-password: demo)
+User point of view: a person picks a report from a drop down list, inputs any parameters required and clicks Run.  The results are displayed in a "generic table" way with generic paging, searching and export functionality.  The best way is to see an example of it running:
+
+http://ec2-176-34-174-133.eu-west-1.compute.amazonaws.com:8080/mifosng-individual-lending-app
+
+username: super1
+
+password: demo
 
 From a developer point of view: a person needs a new report, the developer does the sql and adds it to the reporting metadata making it and the generic functions quickly available.
 
 
-What it isn't?
+## What it isn't?
 
 It's not adhoc reporting as the 'reports' are pre-defined.
-It's not meant to address every reporting need.  However, it is possible to include other reporting mechanisms such as Pentaho Reports and simple charts in the 'drop down list' of reports.  In 
 
-this case, the person still "picks a report from a drop down list, inputs any parameters required and clicks Run" but the output is, of couse, not shown in the 'generic table' way but in a frame.
+It's not meant to address every reporting need.  However, it is possible to include other reporting mechanisms such as Pentaho Reports and simple charts in the 'drop down list' of reports.  In this case, the person still "picks a report from a drop down list, inputs any parameters required and clicks Run" but the output is, of couse, not shown in the 'generic table' way but in a frame.
+
 There's nothing particularly Microfinance/Mifos about this reporting functionality except the authorisation and data scope checks included in the "REST api" (see later)
 
 Limitations
