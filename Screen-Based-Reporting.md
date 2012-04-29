@@ -1,4 +1,4 @@
-# SCREEN BASED REPORTING INTRODUCTION
+# Screen Based Reporting Introduction
 
 This introduction is for developers.  Its purpose is to give a general overview of the functionality, implementation and indications of TODO work for screen based reporting (known as "stretchyreporting" in the code).
 
@@ -6,7 +6,7 @@ It is a pointer to the actual implementation and not necessarily identical to th
 
 Terminology Note: Mifos X = Mifos NG = Mifos Individual Lending
 
-# FUNCTIONALITY
+# Functionality
 
 ## What Is It?
 
@@ -38,16 +38,17 @@ There is no real limitation as long as the report isn't 'crazy' big.  The report
 The generic 'full export' functionality provided may also be sensitive to the size of the report but much less so (i.e. you can probably export pretty massive reports to a csv file).
 
    
-# TECHNICAL IMPLEMENTATION
+# Technical Implementation
 
 There are three parts to the implementation.
 
 ## Metadata Tables
 There are 3 metadata tables that record report details, their parameters and ways of retrieving lists of reports and parameters.  They also contain the sql (which can be parameterized) associated with the reports and parameters.  The tables are installed as part of the mifos X database installation.
+
 They are:
-stretchy_report
-stretchy_report_parameter
-stretchy_parameter
+* stretchy_report
+* stretchy_report_parameter
+* stretchy_parameter
 
 Some standard reports are set up with the installation data but the metadata can be added to and altered in order to add more parameters, reports, and report categorisations.
 
