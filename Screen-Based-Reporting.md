@@ -1,4 +1,4 @@
-# INTRODUCTION
+# SCREEN BASED REPORTING INTRODUCTION
 
 This introduction is for developers.  Its purpose is to give a general overview of the functionality, implementation and indications of TODO work for screen based reporting (known as "stretchyreporting" in the code).
 
