@@ -82,8 +82,8 @@ The UI  implementation of screen based reporting is encapsulated in the JQuery p
 "**flexireport.jsp**" is used by the Individual Lending application to 'kick off' screen based reporting.  The individual lending application uses just one page for all reporting, however, it's trivial to break reporting pages into categories such as All, Loan, Client, Transaction, Pentaho, Charts, Screen - by providing different values for the reportQuery parameter when initialising the plugin (example below).
 
 "jQuery.stretchyReporting" Plugin initialisation inside a java app (hope to be just html based soon).
-
-var reportingParams = {
+`
+`var reportingParams = {
 //metadata database: could use different ones for testing, demos etc
 	rptDB: "mifosngprovider", 	
 //url for running ajax requests for screen based reports and parameters
