@@ -87,18 +87,21 @@ The UI  implementation of screen based reporting is encapsulated in the JQuery p
 var reportingParams = {
 
 //metadata database: could use different ones for testing, demos etc
+
 	rptDB: "mifosngprovider", 	
 
 //url for running ajax requests for screen based reports and parameters
-	RESTUrl: "${baseUrl}api/protected/reporting/flexireport",
 
+	RESTUrl: "${baseUrl}api/protected/reporting/flexireport",
 	pentahoUrl: "${baseUrl}pentahoreport",	//base url if the report is Pentaho
 	exportUrl: "${rootContext}/exportcsv",	//base url if user wants to export to csv file
 
 //directory to find translation files in
+
 	bundleDir: "${resValue}/stretchyreporting/mifosngbundle/",	
 
 //div names used in your html page for holding the various parts of the display
+
 	reportsListDiv: "myListOfReports",			
 	runReportDiv: "myRunReportButton",
 	clearReportDiv: "myClearReportButton",
@@ -106,18 +109,22 @@ var reportingParams = {
 	reportOutputDiv: "myOutput",
 
 //Is initial format Indian format?  True means numbers are displayed in indian format from the start
+
 	indianFormat: false,			
 
 //"Y" puts square brackets round any xlatable item not found in xlate files. 
 //Lets a developer easily see what items are missing	
+
 	highlightMissingXlations: "N",				
 
 	loadingImg: "${resValue}/stretchyreporting/dots64.gif",	//override for "busy" animated gif
 
 //stretchyreporting directory - used to get swf file for copy/export buttons
+
 	resValue: "${resValue}/stretchyreporting/",		
 
 //OAuth 1.0a parameters
+
 	apiKey: "${consumerKey}",
 	sharedSecret: "${consumerSecret}",
 	accessToken: "${accessToken}",
@@ -128,6 +135,7 @@ var reportingParams = {
 //FullReportList is default, but if you used SomeReportList then the initial list of 
 //reports in the drop down list will be got by running the sql of the matching row in
 //the stretchy_parameter metadata table
+
 	reportQuery: "FullReportList"				
 };
 
