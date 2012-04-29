@@ -69,6 +69,9 @@ does parameter replacement on the sql and wraps it a bit to avoid security and m
 runs the sql
 builds up and returns the generic resultset
 
+Note: Pentaho reports and Exporting currently don't go through the retrieveGenericResultset  but have their own controllers/method (search for pentaho and export for these implementations).
+
+
 **TODO**
 
 authorisation and data scope related maintenance and checks not implemented. Dependent on Oauth2 implementation	
@@ -80,6 +83,7 @@ The UI  implementation of screen based reporting is encapsulated in the JQuery p
 "**common-head-stretchyreporting.jsp**" is the include file which has all the css and javascript imports required.
 
 "**flexireport.jsp**" is used by the Individual Lending application to 'kick off' screen based reporting.  The individual lending application uses just one page for all reporting, however, it's trivial to break reporting pages into categories such as All, Loan, Client, Transaction, Pentaho, Charts, Screen - by providing different values for the reportQuery parameter when initialising the plugin (example below).
+
 
 "jQuery.stretchyReporting" Plugin initialisation inside a java app (hope to be just html based soon).
 
