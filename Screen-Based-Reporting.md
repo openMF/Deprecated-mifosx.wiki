@@ -1,28 +1,21 @@
+# INTRODUCTION
 
-Mifos X = Mifos NG = Mifos Individual Lending
+This introduction is for developers.  Its purpose is to give a general overview of the functionality, implementation and indications of TODO work for screen based reporting (known as "stretchyreporting" in the code).
 
+It is a pointer to the actual implementation and not necessarily identical to the current code implementation.  If you have the current Mifos X code & database you should be easily able to identify the implementation from this introduction.
 
+Terminology Note: Mifos X = Mifos NG = Mifos Individual Lending
 
-Screen Based Reporting
+# FUNCTIONALITY
 
-INTRODUCTION
-
-This introduction is for developers.  Its purpose is to give a general overview of the functionality, implementation and indications of TODO work for screen based reporting (known as 
-
-stretchyreporting in the code).
-
-It is a pointer to the actual implementation and not necessarily identical to the current code implementation.  If you have the current Mifos X code & database you should be easily able to identify 
-
-the implementation from this introduction.
-
-
-What Is It?
+## What Is It?
 
 It's one way of making the majority of reporting needs available quickly and cheaply.  
 
-From a user point of view: a person picks a report from a drop down list, inputs any parameters required and clicks Run.  The results are displayed in a "generic table" way with generic paging, 
-
-searching and export functionality.  The best way is to see an example of it running (link to demo)
+User point of view: a person picks a report from a drop down list, inputs any parameters required and clicks Run.  The results are displayed in a "generic table" way with generic paging, searching and export functionality.  The best way is to see an example of it running 
+http://ec2-176-34-174-133.eu-west-1.compute.amazonaws.com:8080/mifosng-individual-lending-app 
+username: super1 
+password: demo)
 
 From a developer point of view: a person needs a new report, the developer does the sql and adds it to the reporting metadata making it and the generic functions quickly available.
 
@@ -143,7 +136,5 @@ var reportingParams = {
 
 jQuery.stretchyReporting.initialise(reportingParams);
  
-
-
 
 
