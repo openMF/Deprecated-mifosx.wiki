@@ -52,7 +52,9 @@ stretchy_parameter
 Some standard reports are set up with the installation data but the metadata can be added to and altered in order to add more parameters, reports, and report categorisations.
 
 **TODO**
+
 List of standard reports not settled yet.
+
 Maintenance pages for reports and parameters not yet developeed.  Important to all admin users to have a structured way to extend the reporting functionality but can also be done suing a MySql GUI tool or ms-access etc).
 
 
@@ -68,6 +70,7 @@ runs the sql
 builds up and returns the generic resultset
 
 **TODO**
+
 authorisation and data scope related maintenance and checks not implemented. Dependent on Oauth2 implementation	
 
 
@@ -81,27 +84,29 @@ The UI  implementation of screen based reporting is encapsulated in the JQuery p
 "jQuery.stretchyReporting" Plugin initialisation inside a java app (hope to be just html based soon).
 
 var reportingParams = {
-	rptDB: "mifosngprovider", 				//metadata database: could use different ones for testing, demos etc
-
-	RESTUrl: "${baseUrl}api/protected/reporting/flexireport",	//url for running ajax requests for screen based reports and parameters
-	pentahoUrl: "${baseUrl}pentahoreport",			//base url if the report is Pentaho
-	exportUrl: "${rootContext}/exportcsv",			//base url if user wants to export to csv file
-
-	bundleDir: "${resValue}/stretchyreporting/mifosngbundle/",	//directory to find translation files in
-
-							//div names used in your html page for holding the various parts of the display
+//metadata database: could use different ones for testing, demos etc
+	rptDB: "mifosngprovider", 	
+//url for running ajax requests for screen based reports and parameters
+	RESTUrl: "${baseUrl}api/protected/reporting/flexireport",
+	pentahoUrl: "${baseUrl}pentahoreport",	//base url if the report is Pentaho
+	exportUrl: "${rootContext}/exportcsv",	//base url if user wants to export to csv file
+//directory to find translation files in
+	bundleDir: "${resValue}/stretchyreporting/mifosngbundle/",	
+//div names used in your html page for holding the various parts of the display
 	reportsListDiv: "myListOfReports",			
 	runReportDiv: "myRunReportButton",
 	clearReportDiv: "myClearReportButton",
 	inputParametersDiv: "myInputParameters",
 	reportOutputDiv: "myOutput",
 
-	indianFormat: false,				//Is current format Indian format?  
-							//True means numbers are display in indian format from the start
-	highlightMissingXlations: "N",				//"Y" puts square brackets round any xlatable item not found in xlate files.
-							//Lets a developer easily see what items are missing
+//Is initial format Indian format?  True means numbers are displayed in indian format from the start
+	indianFormat: false,			
+//"Y" puts square brackets round any xlatable item not found in xlate files. 
+//Lets a developer easily see what items are missing	
+	highlightMissingXlations: "N",				
 	loadingImg: "${resValue}/stretchyreporting/dots64.gif",	//override for "busy" animated gif
-	resValue: "${resValue}/stretchyreporting/",		//stretchyreporting directory - used to get swf file for copy/export buttons
+//stretchyreporting directory - used to get swf file for copy/export buttons
+	resValue: "${resValue}/stretchyreporting/",		
 	
 	//OAuth 1.0a parameters
 	apiKey: "${consumerKey}",
@@ -110,12 +115,12 @@ var reportingParams = {
 	tokenSecret: "${tokenSecret}",
 
 	//other params
-	I18N_Needed: "Y",					//Y is default, if N then no translation lookup occurs
-	reportQuery: "FullReportList"				//FullReportList is default, but if you used SomeReportList then the initial list of 
-							//reports in the drop down list will be got by running the sql of the matching row in
-							//the stretchy_parameter metadata table
+	I18N_Needed: "Y",			//Y is default, if N then no translation lookup occurs
+//FullReportList is default, but if you used SomeReportList then the initial list of 
+//reports in the drop down list will be got by running the sql of the matching row in
+//the stretchy_parameter metadata table
+	reportQuery: "FullReportList"				
 };
 
 jQuery.stretchyReporting.initialise(reportingParams);
  
-
