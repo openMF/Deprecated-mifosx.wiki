@@ -51,40 +51,32 @@ stretchy_parameter
 
 Some standard reports are set up with the installation data but the metadata can be added to and altered in order to add more parameters, reports, and report categorisations.
 
-**TODO**								IMPORTANCE
-List of standard reports not settled yet					Minor
-
-Maintenance pages for reports and parameters not yet developeed		Medium (can be done using mysql GUI tool or ms-access etc)
-
-
+**TODO**
+List of standard reports not settled yet.
+Maintenance pages for reports and parameters not yet developeed.  Important to all admin users to have a structured way to extend the reporting functionality but can also be done suing a MySql GUI tool or ms-access etc).
 
 
 ## REST api 
 
-The rest url passed by the client (Individual Lending) application is "${baseUrl}api/protected/reporting/flexireport".  When a reporting request is made it eventually runs the imporant method called 
+The rest url passed by the client (Individual Lending) application is "**${baseUrl}api/protected/reporting/flexireport**".  When a reporting request is made it eventually runs the imporant method called "**retrieveGenericResultset**" which returns a generic resultset (**GenericResultset**).  The generic resultset contains column heading information as well as the result data.  This allows the JQuery UI to be generic for any result set.
 
-retrieveGenericResultset which returns a generic resultset (GenericResultset).  The generic resultset contains column heading information as well as the result data.  This allows the JQuery UI 
-
-to be generic for any result set.
-
-retrieveGenericResultset 
-checks that the requesting user can run the requested report (authorisation) and use the parameter values passed (data scope)
+**retrieveGenericResultset ** checks that:
+the requesting user can run the requested report (authorisation) and use the parameter values passed (data scope)
 identifies the report sql that needs to be run
 does parameter replacement on the sql and wraps it a bit to avoid security and mysql issues
 runs the sql
 builds up and returns the generic resultset
 
-TODO								IMPORTANCE
-authorisation and data scope relates maintenance and 			Major (dependent on Oauth2 implementation)
-checks not implemented			
+**TODO**
+authorisation and data scope related maintenance and checks not implemented. Dependent on Oauth2 implementation	
 
 
 ## "stretchyreporting" JQuery Plugin
-The UI  implementation of screen based reporting is encapsulated in the JQuery plugin called "stretchyreporting-V.js" (where V is a version number).  stretchyreporting-V.js makes a lot of use of JQuery data table related functionality and other JQuery functionality/plugins  ("i18n" implementation, for example).
+The UI  implementation of screen based reporting is encapsulated in the JQuery plugin called "**stretchyreporting-V.js**" (where V is a version number).  **stretchyreporting-V.js** makes a lot of use of JQuery datatable related functionality and other JQuery functionality/plugins  ("i18n" implementation, for example).
 
-"common-head-stretchyreporting.jsp" is the include file which has all the css and javascript imports required.
+"**common-head-stretchyreporting.jsp**" is the include file which has all the css and javascript imports required.
 
-"flexireport.jsp" is used by the Individual Lending application to 'kick off' screen based reporting.  The individual lending application uses just one page for all reporting, however, it's trivial to break reporting pages into categories such as All, Loan, Client, Transaction, Pentaho, Charts, Screen - by providing different values for the reportQuery parameter when initialising the plugin (example below).
+"**flexireport.jsp**" is used by the Individual Lending application to 'kick off' screen based reporting.  The individual lending application uses just one page for all reporting, however, it's trivial to break reporting pages into categories such as All, Loan, Client, Transaction, Pentaho, Charts, Screen - by providing different values for the reportQuery parameter when initialising the plugin (example below).
 
 "jQuery.stretchyReporting" Plugin initialisation inside a java app (hope to be just html based soon).
 
@@ -126,5 +118,4 @@ var reportingParams = {
 
 jQuery.stretchyReporting.initialise(reportingParams);
  
-
 
