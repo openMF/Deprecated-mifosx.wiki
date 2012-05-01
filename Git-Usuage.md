@@ -15,3 +15,15 @@
 ## Prune local repository of all 'delete branches'
 
 `git remote prune origin`
+
+## List tags
+
+`git tag`
+
+## Create a tag
+
+`git tag -a mifos-il-beta-? -m "Mifos Individual Lending: version beta-?"`
+
+## Push tags to remote repository
+
+`git push --tags`
