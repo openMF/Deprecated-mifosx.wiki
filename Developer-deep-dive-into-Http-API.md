@@ -48,3 +48,8 @@ In mifosx, we create a Java class to represent the resource and annotate it with
 see `mifosngprovider/src/main/java/org/mifosng/platform/api/LoanProductApiResource.java` as an example.
 
 **Note:** At present putting resources under package `org.mifosng.platform.api` of the `mifosngprovider` project.
+
+### List of Resources
+
+1. /loanproducts
+1. /offices
