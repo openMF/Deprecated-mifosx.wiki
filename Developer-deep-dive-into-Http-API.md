@@ -46,6 +46,8 @@ Root resources are those at the first level of hte URL e.g. **/loanproducts**
 In mifosx, we create a Java class to represent the resource and annotate it with Jersey `@Path` annotation to tell jersey to route requests that match the **url path**. 
 
 `
+package org.mifosng.platform.api;
+
 @Path("/v1/loanproducts")
 @Component
 @Scope("singleton")
