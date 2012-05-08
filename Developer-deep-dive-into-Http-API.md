@@ -15,12 +15,12 @@ We can achieve this through:
 1. Resource URLs will be simple and intuitive
 1. JSON will be returned in all responses from the API, including errors
 
-***
-> /loanproducts @POST create new loanproduct
+## Predictable, Simple and Intuitive pattern
 
-|Resource|POST (create)|GET(read)|PUT(update)|DELETE(delete)|
-|/loanproducts| create new loanproduct| list all loanproducts | bulk update loan products | delete all loan products |
-***
+> /loanproducts @POST create new loanproduct
+> /loanproducts @GET list all loanproducts
+> /loanproducts @PUT bulk update loanproducts
+> /loanproducts @DELETE delete all loanproducts
 
 ## Jersey setup
 
