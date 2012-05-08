@@ -30,6 +30,10 @@ In the `mifosngprovider/src/main/webapp/WEB-INF/web.xml` you will see configurat
 
 The support for `com.sun.jersey.spi.spring.container.servlet.SpringServlet` class used comes from Jerseys spring-integration project. See `mifosngprovider/build.gradle` for the dependencies.
 
+## URL Prefix
+
+All urls start with **/api/{version}** e.g **/api/v1** which might be availabe at `https://localhost:8085/mifosng-provider/api/v1/...`
+
 ## Root resources
 
 
