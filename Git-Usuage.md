@@ -10,7 +10,12 @@
 
 ## Delete remote branch
 
-`git push origin :newfeature`
+`git branch -D [branch name]`
+
+## Delete remote branch
+
+`git push origin :[branch name]`  OR
+`git push origin --delete [branch name]`
 
 ## Prune local repository of all 'delete branches'
 
