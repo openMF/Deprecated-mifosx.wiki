@@ -41,4 +41,17 @@ All urls start with **/api/{version}** e.g **/api/v1** which might be availabe a
 
 ## Root resources
 
+Root resources are those at the first level of hte URL e.g. **/loanproducts**
+
+In mifosx, we create a Java class to represent the resource and annotate it with Jersey `@Path` annotation to tell jersey to route requests that match the **url path**. 
+
+`
+@Path("/v1/loanproducts")
+@Component
+@Scope("singleton")
+public class LoanProductApiResource {
+.
+.
+}
+`
 
