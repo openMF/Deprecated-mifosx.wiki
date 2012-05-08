@@ -12,7 +12,12 @@ Heres an overview of what its based on:
 
 We can achieve this through:
 
-1. Resource URLs will be simple and intuitive
+1. Resource URLs will be simple and intuitive - try to keep to at most two levels of resource nesting
+1. Use HTTP verbs for operating on resources - @GET, @POST, @PUT, @DELETE
+1. Use plural nouns and concrete names - e.g. loanproducts over loanproduct or higher abstraction of products.
+1. Simplify associations - e.g. /resource/identifier/resource
+1. Move complexity into query parameters - e.g. /loans?active=true
+1. Use small set of standard HTTP error code responses
 1. JSON will be returned in all responses from the API, including errors
 
 ## Predictable, Simple and Intuitive pattern
