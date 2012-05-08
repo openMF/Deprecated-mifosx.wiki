@@ -17,10 +17,10 @@ We can achieve this through:
 
 ## Predictable, Simple and Intuitive pattern
 
-> /loanproducts @POST create new loanproduct
-> /loanproducts @GET list all loanproducts
-> /loanproducts @PUT bulk update loanproducts
-> /loanproducts @DELETE delete all loanproducts
+1. /loanproducts [@GET list all / @POST create new]
+1. /loanproducts/21 [@GET list loanproduct 21 / @PUT update loanproduct 21]
+1. /offices [@GET list all / @POST create new]
+1. /offices /21 [@GET list office 21 / @PUT update office 21]
 
 ## Jersey setup
 
