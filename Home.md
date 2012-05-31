@@ -16,7 +16,6 @@ For example:
 You should have a directory structure like the following:
 
 mifosx:
-  - mifosng-data
   - mifosng-db
   - mifosng-individual-lending-app
   - mifosng-provider
@@ -50,14 +49,6 @@ This should output some information about version of gradle you are using.
 **Note:** Do not put any remote debugging JVM parameters into JAVA_OPTS, Setting up remote debugging for both provider and individual lending app through gradle and eclipse will be documented later.
 
 ### Eclipsify your application
-
-* Move into the mifosng-data directory.
-
-Execute the following:
-`gradle clean cleanEclipse eclipse`
-
-when this finishes do 
-`gradle clean build uploadArchives`
 
 * Move into the mifosng-provider directory.
 
@@ -100,7 +91,7 @@ Create schema/database named mifosngprovider.
 
 `create database mifosngprovider`
 
-Then apply file; mifosng-db/latest_demo_dump.sql to this database;
+Then apply file; mifosng-db/latest_demo_dump_XXXXXX.sql to this database;
 
 `mysql -u[user] -p[password] mifosngprovider < mifosng-db/latest_demo_dump.sql` 
 
@@ -114,7 +105,7 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-If all has gone well, the application should be available at: [http://localhost:8080/mifosng-individual-lending-app/](http://localhost:8080/mifosng-individual-lending-app/)
+If all has gone well, the application should be available at: [http://localhost:8085/mifosng-individual-lending-app/](http://localhost:8085/mifosng-individual-lending-app/)
 
 You should be able to log in with Username: **super1** and Password: **demo** at the login screen.
 
