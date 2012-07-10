@@ -17,7 +17,6 @@ You should have a directory structure like the following:
 
 mifosx:
   - mifosng-db
-  - mifosng-individual-lending-app
   - mifosng-provider
 
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
@@ -78,7 +77,7 @@ Use the workspace directory you just created.
 
 When opened, in the package explorer of the java perspective, right-click->import->General->Existing projects into workspace. In the dialog that opens, specify the root directory option by browsing to and selecting the mifosx directory that was cloned e.g. c:/dev/githubrepos/mifosx
 
-This show pick up on the three projects you just 'eclipsified' in last step. Click Finish to import projects into workspace. All projects should compile correctly.
+This show pick up on the mifosng-provider project you just 'eclipsified' in last step. Click Finish to import into workspace.
 
 You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java->Compiler->Errors/Warnings
 
@@ -97,7 +96,7 @@ Then apply file; mifosng-db/latest_demo_dump_XXXXXX.sql to this database;
 
 ### Launching mifosx from command line.
 
-**Note:** When launching the application from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
+**Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
 Open up two terminals or command prompts.
 
@@ -105,9 +104,11 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-If all has gone well, the application should be available at: [http://localhost:8085/mifosng-individual-lending-app/](http://localhost:8085/mifosng-individual-lending-app/)
+If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices](https://localhost:8443/mifosng-provider/api/v1/offices)
 
-You should be able to log in with Username: **super1** and Password: **demo** at the login screen.
+For client applications built on top of the platform see the mifosx-community-apps repository.
+
+You should be able to log into platform with Username: **super1** and Password: **demo**.
 
 ## Troubleshooting Help
 
