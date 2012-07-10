@@ -57,17 +57,9 @@ Execute the following:
 when this finishes do 
 `gradle clean war`
 
-* Move into the mifosng-individual-lending-app directory.
-
-Execute the following:
-`gradle clean cleanEclipse eclipse`
-
-when this finishes do 
-`gradle clean war`
-
 Note: `gradle tasks` shows all tasks that can be executed in each directory.
 
-### Import projects source into eclipse
+### Import source into eclipse
 
 Create a new directory for your eclipse workspace. e.g. c:/dev/eclipse-workspaces/mifosx-github
 
