@@ -104,7 +104,7 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
+If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
 For client applications built on top of the platform see the mifosx-community-apps repository.
 
