@@ -27,7 +27,7 @@ When a repository is cloned, it has a default remote called origin that points t
 
 Read more about this at http://help.github.com/fork-a-repo/
 
-### Latest version of Gradle is installed
+### Gradle 1.0 or later is installed
 
 Download gradle from www.gradle.org, be sure to following instructions for installation at http://gradle.org/docs/current/userguide/installation.html
 
@@ -35,11 +35,11 @@ Test gradle installation:
 
 `gradle -version`
 
-This should output some information about version of gradle you are using.
+This should output some information about version of gradle you are using. It must be the 1.0 release version at a minimum.
 
 **Important environment variables of interest:**
 
-`GRADLE_HOME e.g. C:\dev\gradle-1.0-rc-1`
+`GRADLE_HOME e.g. C:\dev\gradle-1.0`
 
 `JAVA_HOME e.g. C:\dev\java\jdk6_u30`
 
@@ -78,13 +78,21 @@ In the Potential programming problems section choose 'ignore' for 'Serializable 
 ### Database setup
 Assuming you already have a version of MySql installed. To get started quickly you can just setup the latest demo database.
 
-Create schema/database named mifosngprovider.
+Mifos X has support for hosting multiple tenants.
 
-`create database mifosngprovider`
+Create schema/database named *mifosplatform-tenants*
 
-Then apply file; mifosng-db/latest_demo_dump_XXXXXX.sql to this database;
+Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql
 
-`mysql -u[user] -p[password] mifosngprovider < mifosng-db/latest_demo_dump.sql` 
+`mysql -u[user] -p[password] mifosplatform-tenants < mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql` 
+
+Create schema/database named mifostenant-default.
+
+`create database mifostenant-default`
+
+Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql to this database;
+
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql` 
 
 ### Launching mifosx from command line.
 
@@ -96,11 +104,11 @@ On the first, move into the mifosng-provider directory and execute `gradle clean
 
 On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
 
-If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices](https://localhost:8443/mifosng-provider/api/v1/offices)
+If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
 For client applications built on top of the platform see the mifosx-community-apps repository.
 
-You should be able to log into platform with Username: **super1** and Password: **demo**.
+You should be able to log into platform with Username: **mifos** and Password: **password**.
 
 ## Troubleshooting Help
 
