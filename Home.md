@@ -82,13 +82,15 @@ Mifos X has support for hosting multiple tenants.
 
 Create schema/database named *mifosplatform-tenants*
 
+*create database `mifosplatform-tenants`*
+
 Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql
 
 `mysql -u[user] -p[password] mifosplatform-tenants < mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql` 
 
 Create schema/database named mifostenant-default.
 
-`create database mifostenant-default`
+*create database `mifostenant-default`*
 
 Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql to this database;
 
