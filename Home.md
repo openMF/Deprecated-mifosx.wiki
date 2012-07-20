@@ -100,11 +100,9 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
-Open up two terminals or command prompts.
+Open up a terminals or command prompt.
 
-On the first, move into the mifosng-provider directory and execute `gradle clean tomcatRunWar`
-
-On the second, move into the mifosng-individual-lending-app directory and execute `gradle clean tomcatRunWar`
+On terminal, move into the *mifosng-provider* directory and execute `gradle clean tomcatRunWar`
 
 If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
