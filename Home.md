@@ -1,8 +1,15 @@
 #  mifosx
+This page lists out the instructions for getting started on mifosx for Developers.
 
-## Developer instructions
+## Github & Git
 
 ### Fork the project on your personal github account.
+
+If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
+
+Once you have a github account, the next step is to *fork* https://github.com/keithwoodlock/mifosx.
+
+see https://help.github.com/articles/fork-a-repo for help on forking in github.
 
 ### Clone the repository to your local machine. 
 
@@ -12,6 +19,10 @@ Create a directory in which you want the cloned project to exist within: e.g. in
 
 For example:
 `git@github.com:USERNAME/mifosx.git`
+
+see https://help.github.com/articles/fork-a-repo for help on forking in github
+
+see https://help.github.com/articles/which-remote-url-should-i-use
 
 You should have a directory structure like the following:
 
