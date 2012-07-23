@@ -164,8 +164,23 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 
 ## Starting the Mifos X Platform From The Command Line.
 
+### If Using Different MySQL than what is configured
+
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
+Also, you want to update the *schema settings* to be used for each tenant database:
+
+`
+UPDATE `mifosplatform-tenants`.`tenants`
+SET
+`schema_server` = 'localhost',
+`schema_server_port` = '3306',
+`schema_username` = 'mifos',
+`schema_password` = 'mifos'
+WHERE id=1;
+`
+
+### Commands
 Open up a terminals or command prompt.
 
 On terminal, move into the *mifosng-provider* directory and execute `gradle clean tomcatRunWar`
