@@ -8,7 +8,7 @@ We use Github & Git as we want:
 
 * To *simplify* the way *individuals and organisations* can get access to the source code of our software.
 * Allow *individuals and organisations* to independently make changes and extend the software for their own needs
-* Allow *individuals and organisations* to easily contribute back any work they do.
+* Allow *individuals and organisations* to easily contribute back any work they do through the *Fork & Pull* model.
 
 Developers should follow the instructions below to make the above possible.
 
@@ -63,7 +63,7 @@ Read more about this at http://help.github.com/fork-a-repo/
 
 ### Contributing back changes to original repository/authors
 
-We would expect people to use Githubs tools here and to send up pull-requests.
+We would expect people to use the *Fork & Pull* model for collaborating back. Simply this means that we expect you to use Githubs tools here and to send pull-requests to us when you have a piece of work you want to contribute back.
 
 Read more here: https://help.github.com/articles/using-pull-requests
 
