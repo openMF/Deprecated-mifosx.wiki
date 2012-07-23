@@ -168,7 +168,9 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
-Also, you want to update the *schema settings* to be used for each tenant database:
+Also, you want to update the *schema settings* associated with each entry in the `mifosplatform-tenants` database:
+
+Example of updating tenant with id 1 to use mifos/mifos as username/password for database connections.
 
 `
 UPDATE mifosplatform-tenants.tenants
