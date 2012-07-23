@@ -162,7 +162,7 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 
 `mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql` 
 
-### Launching mifosx from command line.
+## Starting the Mifos X Platform From The Command Line.
 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
@@ -172,11 +172,11 @@ On terminal, move into the *mifosng-provider* directory and execute `gradle clea
 
 If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
-For client applications built on top of the platform see the mifosx-community-apps repository.
-
 You should be able to log into platform with Username: **mifos** and Password: **password**.
+
+For client applications built on top of the platform see the https://github.com/keithwoodlock/mifosx-community-apps repository.
 
 ## Troubleshooting Help
 
 ### BindException Errors
-If you get the _java.net.BindException: Address already in use <null>:8080_ exception whilst running the gradle command inside the mifosng-individual-lending-app directory, you may need to kill the process which is already using 8080 (`netstat -aon | grep 8080`).
+If you get the _java.net.BindException: Address already in use <null>:8080_ exception whilst running the gradle command inside the *mifosng-provider* directory, you may need to kill the process which is already using 8080 (`netstat -aon | grep 8080`).
