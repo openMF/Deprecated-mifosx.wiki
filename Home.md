@@ -171,12 +171,12 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 Also, you want to update the *schema settings* to be used for each tenant database:
 
 `
-UPDATE `mifosplatform-tenants`.`tenants`
+UPDATE mifosplatform-tenants.tenants
 SET
-`schema_server` = 'localhost',
-`schema_server_port` = '3306',
-`schema_username` = 'mifos',
-`schema_password` = 'mifos'
+schema_server = 'localhost',
+schema_server_port = '3306',
+schema_username = 'mifos',
+schema_password = 'mifos'
 WHERE id=1;
 `
 
