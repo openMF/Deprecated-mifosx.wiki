@@ -1,7 +1,16 @@
 #  mifosx
+
 This page lists out the instructions for getting started on mifosx for Developers.
 
 ## Github & Git
+
+We use Github & Git as we want:
+
+* To *simplify* the way *individuals and organisations* can get access to the source code of our software.
+* Allow *individuals and organisations* to independently make changes and extend the software for their own needs
+* Allow *individuals and organisations* to easily contribute back any work they do.
+
+Developers should follow the instructions below to make the above possible.
 
 ### Fork the project on your personal github account.
 
@@ -47,6 +56,16 @@ To pull in *upstream* changes from repository you forked:
 *Note:* the use of rebase for pulling in changes on top of your possible local dev changes as opposed to merge.
 
 Read more about this at http://help.github.com/fork-a-repo/
+
+### Push local changes to forked repository
+
+`git push origin [branchname]` e.g. `git push origin master`
+
+### Contributing back changes to original repository/authors
+
+We would expect people to use Githubs tools here and to send up pull-requests.
+
+Read more here: https://help.github.com/articles/using-pull-requests
 
 ## Gradle Setup
 
