@@ -112,6 +112,16 @@ This show pick up on the mifosng-provider project you just 'eclipsified' in last
 
 On the debugger (see menu icon that looks like a bug/spider), choose *Debug configurations...*
 
+1. Select *Remote Java Application* from list of configurations and click the icon on top for *New launch configuration*
+1. For name enter something like: *Remote debug mifosx platform*
+1. In connect tab, ensure the following
+   - project: mifosng-provider
+   - Host: localhost
+   - Port: 8005 (or whatever you chose when adding remote debugging paramaters in the setting up gradle section)
+1. In common tab, tick of dispay in favourites for *Debug*
+
+Apply/Save these changes and select the saved *launch configuration* from your debug menu to attach the debugger to the already running mifosx platform (if the platform isnt running you will get message from eclipse saying it cant attach to JVM etc)
+
 ## Database setup
 Assuming you already have a version of MySql installed. To get started quickly you can just setup the latest demo database.
 
