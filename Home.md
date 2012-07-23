@@ -30,11 +30,20 @@ mifosx:
   - mifosng-db
   - mifosng-provider
 
+### Configure remotes
+
 When a repository is cloned, it has a default remote called origin that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you need to add another remote named upstream:
 
 `git remote add upstream git@github.com:keithwoodlock/mifosx.git`
 
+### Pull in upstream changes
+
+To pull in *upstream* changes from repository you forked:
+
 `git fetch upstream`
+`git rebase upstream/master`
+
+*Note:* the use of rebase for pulling in changes on top of your possible local dev changes.
 
 Read more about this at http://help.github.com/fork-a-repo/
 
