@@ -62,7 +62,7 @@ For storing information relevant to all the platform tenants we use the `mifospl
 The java class `org.mifosng.platform.infrastructure.TenantAwareBasicAuthenticationFilter` is responsible for checking each request to see if it has a tenant identifer in it to determine against which schema the request should be processed. There are two ways to pass this tenant information:
 
 1. As a request header - A header named `X-Mifos-Platform-TenantId` is looked for e.g. `X-Mifos-Platform-TenantId: default`
-1. If the request header doesnt exists, a check is done for a query parameter named `tenantIdentifier` e.g. `tenantIdentifier=default`
+1. If the request header doesnt exist, a check is done for a query parameter named `tenantIdentifier` e.g. `tenantIdentifier=default`
 
 
 
