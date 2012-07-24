@@ -50,3 +50,20 @@ An example resource would be `org.mifosng.platform.api.LoanProductsApiResource`.
 
 The `@Path("/loanproducts")` indicates that this resouces is invoked when requests match `https://localhost:8443/mifosng-provider/api/v1/loanproducts` URL.
 
+### Multi-tenant support
+
+MifosX platform has support for hosting multiple tenants in seperate schemas and serving their data through the one running server application.
+
+#### Tenants Database
+
+For storing information relevant to all the platform tenants we use the `mifosplatform-tenants` database which has one table in it for now `tenants`.
+
+#### Multi-tenant aware Filter
+
+The java class `org.mifosng.platform.infrastructure.TenantAwareBasicAuthenticationFilter` is responsible for checking each request to see if it has a tenant identifer in it to determine against which schema the request should be processed. There are two ways to pass this tenant information:
+1. As a request header - A header named `X-Mifos-Platform-TenantId` is looked for e.g. `X-Mifos-Platform-TenantId: default`
+2. If the request header doesnt exists, a check is done for a query parameter named `tenantIdentifier` e.g. `tenantIdentifier=default`
+
+
+
+### Cross-Origin Request (CORs) support
