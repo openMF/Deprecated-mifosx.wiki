@@ -164,7 +164,7 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup
 
 ## Starting the Mifos X Platform From The Command Line.
 
-### If Using Different MySQL than what is configured
+### If Using Different MySQL User/Password than what is configured
 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
