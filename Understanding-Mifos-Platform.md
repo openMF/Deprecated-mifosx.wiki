@@ -12,6 +12,7 @@ The key topics to talk about are:
 
 * RESTful API
 * Multi-tenant support
+* Cross-Origin Request (CORs) support
 
 ### RESTful API
 
@@ -32,11 +33,20 @@ Simply put:
 
 #### Documentation
 
-You have find published documentation on the API at https://ec2-46-137-62-163.eu-west-1.compute.amazonaws.com:8443/api-docs/apiLive.htm
+You can find published documentation on the API at https://ec2-46-137-62-163.eu-west-1.compute.amazonaws.com:8443/api-docs/apiLive.htm
 
 #### Technical Points
 * The API only accepts and returns JSON.
 * The API is JAX-RS compliant and uses Jersey (http://jersey.java.net/) as the JAX-RS implementation
 * As the API is RESTful, CRUD operations are exposed through HTTP's @POST,@GET,@PUT,@DELETE
 * The API is secured using BASIC Auth (Spring security is the implementation technology used to enforce basic auth on platform)
-* As the platform is RESTful, it is **stateless** and every request to the platform requires credentials so authentication and authorization checks can be done. As such there is no **session** concept. Horizontal scaling is a breeze if need be.
+* As the platform is RESTful, it is **stateless** and every request to the platform requires credentials so authentication and authorization checks can be done. As such there is no **session** concept. Horizontal scaling is a breeze if need be. 
+
+#### Where to look in the code base
+
+The java class `org.mifosng.platform.infrastructure.TenantAwareBasicAuthenticationFilter` is the most interesting entry point for every request coming into the platform. If you were debugging the platform, every qualifying request should reach this point.
+
+An example resource would be `org.mifosng.platform.api.LoanProductsApiResource`. 
+
+The `@Path("/loanproducts")` indicates that this resouces is invoked when requests match `https://localhost:8443/mifosng-provider/api/v1/loanproducts` URL.
+
