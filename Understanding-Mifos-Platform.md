@@ -64,6 +64,12 @@ The java class `org.mifosng.platform.infrastructure.TenantAwareBasicAuthenticati
 1. As a request header - A header named `X-Mifos-Platform-TenantId` is looked for e.g. `X-Mifos-Platform-TenantId: default`
 1. If the request header doesnt exist, a check is done for a query parameter named `tenantIdentifier` e.g. `tenantIdentifier=default`
 
+If multi-tenant details supplied are valid (exist in tenants database), we use the details supplied on the `mifosplatform-tenants` database to know what schema we should connect with for this request. These details are stored in a `ThreadLocal` variable so they can be got at later on in the request when needed by other parts of code.
 
+#### Multi-tenant aware datasource
+
+The Java class `org.mifosng.platform.infrastructure.TenantAwareRoutingDataSource` is responsible for **routing** or **delegating** the process of getting a connection to the correct schema. 
+
+It will return a new or existing pooled connection datasource based on the *tenant identifier* that was provided in the given request.
 
 ### ???
