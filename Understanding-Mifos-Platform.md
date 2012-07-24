@@ -15,6 +15,8 @@ The key topics to talk about are:
 
 ### RESTful API
 
+#### Summary
+
 The RESTful API is the public contract of the platform with the outside world. The goal of this API is to empower developers to quickly get up to speed with the API so they can support:
 * Client application development on top of platform
 * Integrate other applications/systems with the platform capabilities
@@ -27,3 +29,14 @@ Some might say its:
 
 Simply put:
 * The RESTful API is a simple and pragmatic way of exposing the capabilities of the platform that are of use to client application developers and systems integrators. 
+
+#### Documentation
+
+You have find published documentation on the API at https://ec2-46-137-62-163.eu-west-1.compute.amazonaws.com:8443/api-docs/apiLive.htm
+
+#### Technical Points
+* The API only accepts and returns JSON.
+* The API is JAX-RS compliant and uses Jersey (http://jersey.java.net/) as the JAX-RS implementation
+* As the API is RESTful, CRUD operations are exposed through HTTP's @POST,@GET,@PUT,@DELETE
+* The API is secured using BASIC Auth (Spring security is the implementation technology used to enforce basic auth on platform)
+* As the platform is RESTful, it is **stateless** and every request to the platform requires credentials so authentication and authorization checks can be done. As such there is no **session** concept. Horizontal scaling is a breeze if need be.
