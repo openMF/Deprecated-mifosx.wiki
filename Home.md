@@ -33,7 +33,7 @@ see https://help.github.com/articles/fork-a-repo for help on forking in github
 
 see https://help.github.com/articles/which-remote-url-should-i-use
 
-You should have a directory structure like the following:
+After the clone operation has completed (should be pretty quick), you should have a directory structure like the following:
 
 mifosx:
   - mifosng-db
