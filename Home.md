@@ -12,7 +12,7 @@ We use Github & Git as we want:
 
 Developers should follow the instructions below to make the above possible.
 
-### Fork the project on your personal github account.
+### Fork the project on your personal or organisation github account.
 
 If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
 
