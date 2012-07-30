@@ -8,7 +8,7 @@
 
 `git push origin [branch name]`
 
-## Delete remote branch
+## Delete local branch
 
 `git branch -D [branch name]`
 
@@ -16,6 +16,8 @@
 
 `git push origin :[branch name]`  OR
 `git push origin --delete [branch name]`
+
+If the remote branch also has a tag of the same name and you get an error try `git push origin :refs/heads/[branch name]`
 
 ## Prune local repository of all 'delete branches'
 
