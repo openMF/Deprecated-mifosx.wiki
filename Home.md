@@ -45,13 +45,29 @@ When a repository is cloned, it has a default remote called `origin` that points
 
 `git remote add upstream git@github.com:keithwoodlock/mifosx.git`
 
-### Pull in upstream changes
+### Create a topic branch for each unique piece of work
+
+Its probably easiest if you create a new 'topic' branch on your forked repository for each unique piece of work rather than commit changes directly into master. Why? 
+
+It means you can work on something very specific, get it up to date and send a 'pull request', To move on to a seperate piece of work, you simply create a different branch. It might also make it easier to keep up to date with the keithwoodlock/mifosx repository as explained in next section.
+
+### Pull in upstream changes & Keeping your forked repository up to date.
+
+There will be development changes to the keithwoodlock/mifosx almost every day for the foreseeable future so its important to keep your fork of the software up to date with the latest changes.
 
 To pull in *upstream* changes from repository you forked:
 
-`git fetch upstream`
+`git checkout master`  ... to make sure you are on the master branch
 
-`git rebase upstream/master`
+`git fetch upstream`    ...fetches changes from upstream respository but does not merge/rebase them
+
+`git merge upstream/master`   ... merge in the new changes from upstream/master repository into your repository and branch (should be master)
+
+`git checkout my-topic-branch`   ... switch to the topic branch you are using for piece of development work
+
+`git rebase master`     ... rebase your topic branch which means, take in all latest changes and replay your work in topic branch on top of this - this produces cleaner versions/history
+
+ 
 
 *Note:* the use of rebase for pulling in changes on top of your possible local dev changes as opposed to merge.
 
