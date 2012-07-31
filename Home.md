@@ -67,8 +67,6 @@ To pull in *upstream* changes from repository you forked:
 
 `git rebase master`     ... rebase your topic branch which means, take in all latest changes and replay your work in topic branch on top of this - this produces cleaner versions/history
 
- 
-
 *Note:* the use of rebase for pulling in changes on top of your possible local dev changes as opposed to merge.
 
 Read more about this at http://help.github.com/fork-a-repo/
@@ -82,6 +80,10 @@ Read more about this at http://help.github.com/fork-a-repo/
 We would expect people to use the *Fork & Pull* model for collaborating back. Simply this means that we expect you to use Githubs tools here and to send pull-requests to us when you have a piece of work you want to contribute back.
 
 Read more here: https://help.github.com/articles/using-pull-requests
+
+**Optional:** If possible, it would nice if you could have your work in one commit rather than several broken up commits. If you followed advice on using a 'topic-branch' for you work and you have used **rebase** to get your changes up to date with the latest, and its only you doing work, you should be able to **squash** your changes over several commits into one commit
+
+`git rebase -i HEAD~2`      ... squash last two commits i did on this branch into one.
 
 ## Gradle Setup
 
