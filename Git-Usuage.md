@@ -34,3 +34,23 @@ If the remote branch also has a tag of the same name and you get an error try `g
 ## Push tags to remote repository
 
 `git push --tags`
+
+## Handling Pull Requests
+
+see https://help.github.com/articles/using-pull-requests
+
+in keithwoodlock/mifosx:
+
+`git checkout master`  # Check out your master branch
+
+`git remote add [forkusername] git://github.com/[forkrepository]/mifosx.git`  # Add a new remote named after forks maintainer
+
+`git fetch [remotename]` # Pull in all the commits from the remote
+
+`git merge [remote]/[branch]` # Merge your master branch into the branch from the remote
+
+**Optional:** Might want to create a local branch with the 'pull request changes':
+
+`git checkout -b [new branch name]`
+
+`git push origin master` # Push your newly-merged branch back to GitHub
