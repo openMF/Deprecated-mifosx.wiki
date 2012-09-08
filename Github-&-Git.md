@@ -29,5 +29,4 @@ see Git pro book for what to do for first time setup: http://git-scm.com/book/en
 Of note is:
 
 `$ git config --global user.name "John Doe"`
-
 `$ git config --global user.email johndoe@example.com`
