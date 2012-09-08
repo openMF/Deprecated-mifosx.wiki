@@ -18,28 +18,11 @@ see [Eclipse setup](https://github.com/keithwoodlock/mifosx/wiki/Eclipse)
 
 see [MySQL database setup](https://github.com/keithwoodlock/mifosx/wiki/MySQL-Database-Setup)
 
-## Starting the Mifos X Platform From The Command Line.
-
-### If Using Different MySQL User/Password than what is configured
-
-**Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
-
-Also, you want to update the *schema settings* associated with each entry in the `mifosplatform-tenants` database:
-
-Example of updating tenant with id 1 to use mifos/mifos as username/password for database connections.
-
-`
-UPDATE mifosplatform-tenants.tenants
-SET
-schema_server = 'localhost',
-schema_server_port = '3306',
-schema_username = 'mifos',
-schema_password = 'mifos'
-WHERE id=1;
-`
+## Launching platform server locally from the command line
 
 ### Commands
-Open up a terminals or command prompt.
+
+Open up a terminal/command prompt.
 
 On terminal, move into the *mifosng-provider* directory and execute `gradle clean tomcatRunWar`
 
@@ -48,6 +31,12 @@ If all has gone well, the platform should be available at: [https://localhost:84
 You should be able to log into platform with Username: **mifos** and Password: **password**.
 
 For client applications built on top of the platform see the https://github.com/keithwoodlock/mifosx-community-apps repository.
+
+### If Using Different MySQL User/Password than what is configured
+
+**Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
+
+Also, see [MySQL database setup](https://github.com/keithwoodlock/mifosx/wiki/MySQL-Database-Setup) which also requires some actions if using a user/password different to root/mysql.
 
 ## Troubleshooting Help
 
