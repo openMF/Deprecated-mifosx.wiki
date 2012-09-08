@@ -40,4 +40,5 @@ schema_username = 'mifos',
 schema_password = 'mifos'
 WHERE id=1;
 `
+
 see [Launching platform server locally from the command line](https://github.com/keithwoodlock/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
