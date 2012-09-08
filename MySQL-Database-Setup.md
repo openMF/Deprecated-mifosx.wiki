@@ -21,15 +21,13 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared
 
 Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql to this database;
 
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql` 
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql`
 
-## Starting the Mifos X Platform From The Command Line.
+### Important: If Using Different MySQL User/Password than what is configured
 
-### If Using Different MySQL User/Password than what is configured
+**Note:** By default, the files you clone from repository for setting up mysql and launching the application from the commad line assume a database user/password of **root/mysql**. Its likely that you have a different database user/password on your development machine so you should do the following:
 
-**Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
-
-Also, you want to update the *schema settings* associated with each entry in the `mifosplatform-tenants` database:
+1. Update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
 
 Example of updating tenant with id 1 to use mifos/mifos as username/password for database connections.
 
@@ -42,3 +40,5 @@ schema_username = 'mifos',
 schema_password = 'mifos'
 WHERE id=1;
 `
+
+**Note:** For the application to successfully startup correctly from command line you should change the user/password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
