@@ -27,7 +27,6 @@ see Git pro book online for instructions for your operating system: http://git-s
 see Git pro book for what to do for first time setup: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
 
 Of note is:
-`
-$ git config --global user.name "John Doe"
-$ git config --global user.email johndoe@example.com
-`
+
+`$ git config --global user.name "John Doe"`
+`$ git config --global user.email johndoe@example.com`
