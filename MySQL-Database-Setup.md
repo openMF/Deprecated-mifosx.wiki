@@ -40,5 +40,4 @@ schema_username = 'mifos',
 schema_password = 'mifos'
 WHERE id=1;
 `
-
-**Note:** For the application to successfully startup correctly from command line you should change the user/password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
+see [Launching platform server locally from the command line](https://github.com/keithwoodlock/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
