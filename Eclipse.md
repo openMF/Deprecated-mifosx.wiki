@@ -22,7 +22,7 @@ Use the workspace directory you just created.
 
 When opened, in the package explorer of the java perspective, right-click *import->General->Existing projects* into workspace. In the dialog that opens, specify the root directory option by browsing to and selecting the mifosx directory that was cloned e.g. c:/dev/githubrepos/mifosx
 
-This show pick up on the mifosng-provider project you just 'eclipsified' in last step. Click Finish to import into workspace.
+This should pick up on the *mifosng-provider* project you just 'eclipsified' in last step. Click *Finish* to import into workspace.
 
 *Note:* You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java->Compiler->Errors/Warnings. In the Potential programming problems section choose 'ignore' for 'Serializable class without serialVersionUID:' option.
 
