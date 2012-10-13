@@ -17,7 +17,7 @@ Developers should follow the instructions below to make the above possible.
 1. [Git quick reference - http://gitref.org](http://gitref.org)
 1. [ThinkUp develop from source](http://thinkupapp.com/docs/contribute/developers/devfromsource.html)
 
-Note: The ThinkUp documentation on developing from source is very good. I will most likely change our documentation to that stype/format and come up with a graphic to illustrate what we do which would be very much the same as the one they have created.
+Note: The ThinkUp documentation on developing from source is very good. I will most likely change our documentation to that style/format and come up with a graphic to illustrate what we do which would be very much the same as the one they have created.
 
 ### Install Git on your local machine
 
