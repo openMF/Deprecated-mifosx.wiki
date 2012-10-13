@@ -10,6 +10,12 @@ We use Github & Git as we want:
 
 Developers should follow the instructions below to make the above possible.
 
+### Useful links
+
+1. [Pro Git book - http://git-scm.com/book/](http://git-scm.com/book/)
+1. [Git workflows book - http://documentup.com/skwp/git-workflows-book](http://documentup.com/skwp/git-workflows-book)
+1. [Git quick reference - http://gitref.org/](http://gitref.org)
+
 ### Fork the project on your personal or organisation github account.
 
 If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
