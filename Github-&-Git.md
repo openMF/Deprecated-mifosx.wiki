@@ -1,6 +1,6 @@
 # Introduction
 
-This page describes how we use Git & Github. It is aimed at individuals and organisations who may wish to get/use the source code, or contribute back to the source code through the colloboration model.
+This page describes how we use Git & Github. It is aimed at individuals and organisations who may wish to get/use the source code, or contribute back to the source code through the collaboration model.
 
 We use Github & Git as we want:
 
