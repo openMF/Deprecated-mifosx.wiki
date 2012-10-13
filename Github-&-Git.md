@@ -16,14 +16,6 @@ Developers should follow the instructions below to make the above possible.
 1. [Git workflows book - http://documentup.com/skwp/git-workflows-book](http://documentup.com/skwp/git-workflows-book)
 1. [Git quick reference - http://gitref.org/](http://gitref.org)
 
-### Fork the project on your personal or organisation github account.
-
-If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
-
-Once you have a github account, the next step is to *fork* https://github.com/keithwoodlock/mifosx.
-
-see https://help.github.com/articles/fork-a-repo for help on forking in github.
-
 ### Install Git on your local machine
 
 see Git pro book online for instructions for your operating system: http://git-scm.com/book/en/Getting-Started-Installing-Git
@@ -43,6 +35,14 @@ and `git config --list` to check your git configuration.
 When on windows, make sure to check that the following is set: `core.autocrlf=true`
 
 We do this when using git on windows as all the files in the respository should have LF line endings. With `core.autocrlf=true`, all LF line endings are converted to CRLF line endings on checkout to a Windows machine. All files are converted back to LF line endings on commit from a Windows PC.
+
+### Fork the project on your personal or organisation github account.
+
+If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
+
+Once you have a github account, the next step is to *fork* https://github.com/keithwoodlock/mifosx.
+
+see https://help.github.com/articles/fork-a-repo for help on forking in github.
 
 ### Clone the repository to your local machine. 
 
