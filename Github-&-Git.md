@@ -41,7 +41,7 @@ We do this when using git on windows as all the files in the respository should 
 
 ### Fork the project on your personal or organisation github account.
 
-If you dont have a github account already then you need to sign up and create one on on github.com (free accounts are fine).
+If you dont have a github account already then you need to [sign up](https://github.com/signup/free) and create one on on github.com (free accounts are fine).
 
 Once you have a github account, the next step is to *fork* https://github.com/keithwoodlock/mifosx.
 
