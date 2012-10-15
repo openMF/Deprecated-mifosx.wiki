@@ -9,7 +9,7 @@ Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 ### Create schema/database named *mifosplatform-tenants*
 
-> create database 'mifosplatform-tenants';
+> create database \`mifosplatform-tenants\`;
 
 Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql
 
@@ -17,11 +17,11 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared
 
 ### Create schema/database named *mifostenant-default*
 
-> create database 'mifostenant-default';
+> create database \`mifostenant-default\`;
 
 Then apply file; mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql to this database;
 
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/mifostenant-default.backup.sql`
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/multi-tenant-demo-backups/bk_mifostenant-default.sql`
 
 ### Important: If Using Different MySQL User/Password than what is configured
 
