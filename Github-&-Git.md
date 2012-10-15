@@ -108,6 +108,12 @@ We would expect people to use the *Fork & Pull* model for collaborating back. Si
 
 Read more here: https://help.github.com/articles/using-pull-requests
 
-**Optional:** If possible, it would nice if you could have your work in one commit rather than several broken up commits. If you followed advice on using a 'topic-branch' for you work and you have used **rebase** to get your changes up to date with the latest, and its only you doing work, you should be able to **squash** your changes over several commits into one commit
+**Optional:** If possible, it would nice if you could have your work in one commit rather than several broken up commits. If you followed advice on using a 'topic-branch' for you work and you have used **rebase** to get your changes up to date with the latest, and its only you doing work, you should be able to **squash** your changes over several commits into one commit as follows:
 
 `git rebase -i HEAD~2`      ... squash last two commits i did on this branch into one.
+
+or you can also **reset** your latest commits and re-commit as one as follows:
+
+`git reset HEAD~2`       ... reset last two commits (uncommits all changes in last two commits back to local changes)
+
+`git status` should should last two commits as uncommitted again, then simply re-commit `git commit -a -m "my commit message"`
