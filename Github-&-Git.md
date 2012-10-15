@@ -88,7 +88,7 @@ To pull in *upstream* changes from repository you forked:
 
 `git fetch upstream`    ...fetches changes from upstream respository but does not merge/rebase them
 
-`git merge upstream/master`   ... merge in the new changes from upstream/master repository into your repository and branch (should be master)
+`git merge upstream/master`   ... merge in the new changes from upstream/master repository into your repositories master branch (**You should not have any local changes on your master branch, if you do, use rebase**)
 
 `git checkout my-topic-branch`   ... switch to the topic branch you are using for piece of development work
 
