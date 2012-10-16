@@ -19,13 +19,13 @@ Developers should follow the instructions below to make the above possible.
 
 Note: The ThinkUp documentation on developing from source is very good. I will most likely change our documentation to that style/format and come up with a graphic to illustrate what we do which would be very much the same as the one they have created.
 
-### Install Git on your local machine
+### Install Git on your local machine & First time setup
 
-see Git pro book online for instructions for your operating system: http://git-scm.com/book/en/Getting-Started-Installing-Git
+There are a few places which contain good instructions on how to do this:
 
-### First time setup on your local machine
-
-see Git pro book for what to do for first time setup: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
+1. [set-up-git](https://help.github.com/articles/set-up-git)
+1. Git pro book online http://git-scm.com/book/en/Getting-Started-Installing-Git
+1. Git pro book for what to do for first time setup: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
 
 Of note is:
 
@@ -53,8 +53,7 @@ Create a directory in which you want the cloned project to exist within: e.g. in
 
 `git clone [fork repository url]`
 
-For example:
-`git@github.com:USERNAME/mifosx.git`
+For example: `git@github.com:USERNAME/mifosx.git`
 
 see https://help.github.com/articles/fork-a-repo for help on forking in github
 
