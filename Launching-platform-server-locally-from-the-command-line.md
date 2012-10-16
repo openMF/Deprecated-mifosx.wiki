@@ -8,6 +8,8 @@ On terminal, move into the *mifosng-provider* directory and execute `gradle clea
 
 If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
+The server part of application logs to: `mifosng-provider\build\tmp\tomcatRunWar\logs\mifos-platform.log`
+
 You should be able to log into platform with Username: **mifos** and Password: **password**.
 
 For client applications built on top of the platform see the https://github.com/keithwoodlock/mifosx-community-apps repository.
