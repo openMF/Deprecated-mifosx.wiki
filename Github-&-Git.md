@@ -89,11 +89,15 @@ To pull in *upstream* changes from repository you forked:
 
 `git merge upstream/master`   ... merge in the new changes from upstream/master repository into your repositories master branch (**You should not have any local changes on your master branch, if you do, use rebase**)
 
+`git push origin master`   ... push up the just merged changes to the master branch on your fork
+
 `git checkout my-topic-branch`   ... switch to the topic branch you are using for piece of development work
 
 `git rebase master`     ... rebase your topic branch which means, take in all latest changes and replay your work in topic branch on top of this - this produces cleaner versions/history
 
 *Note:* the use of rebase for pulling in changes on top of your possible local dev changes as opposed to merge.
+
+`git push origin [branchname]` ... do this if you are ready to push up your topic branch to your github account.
 
 Read more about this at http://help.github.com/fork-a-repo/
 
