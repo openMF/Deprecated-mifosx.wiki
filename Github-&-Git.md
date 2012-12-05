@@ -69,6 +69,11 @@ mifosx:
 
 When a repository is cloned, it has a default remote called `origin` that points to your fork on GitHub, not the original repository it was forked from. To keep track of the original repository, you should add another remote named `upstream`:
 
+The easiest way is to use the https url
+`git remote add upstream https://github.com/keithwoodlock/mifosx.git`
+
+or if you have ssh set up you can use that url instead:
+
 `git remote add upstream git@github.com:keithwoodlock/mifosx.git`
 
 ### Create a topic branch for each unique piece of work
