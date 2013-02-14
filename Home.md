@@ -4,7 +4,7 @@ This page lists out the instructions for getting started on mifosx for Developer
 
 ## Github & Git
 
-see [Github-&-Git](/wiki/Github-&-Git)
+see [Github-&-Git](https://github.com/openMF/mifosx/wiki/Github-&-Git)
 
 ## Gradle Setup
 
@@ -12,15 +12,15 @@ see [Gradle setup](https://github.com/openMF/mifosx/wiki/Gradle)
 
 ## Eclipse Setup
 
-see [Eclipse setup](https://github.com/keithwoodlock/mifosx/wiki/Eclipse)
+see [Eclipse setup](https://github.com/openMF/mifosx/wiki/Eclipse)
 
 ## Database setup
 
-see [MySQL database setup](https://github.com/keithwoodlock/mifosx/wiki/MySQL-Database-Setup)
+see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup)
 
 ## Launching platform server locally from the command line
 
-see [Launching platform server locally from the command line](https://github.com/keithwoodlock/mifosx/wiki/Launching-platform-server-locally-from-the-command-line)
+see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line)
 
 ## Troubleshooting Help
 
