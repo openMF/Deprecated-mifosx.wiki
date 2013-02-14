@@ -4,7 +4,7 @@ This page lists out the instructions for getting started on mifosx for Developer
 
 ## Github & Git
 
-see [Github-&-Git](https://github.com/keithwoodlock/mifosx/wiki/Github-&-Git)
+see [Github-&-Git](Github-&-Git)
 
 ## Gradle Setup
 
