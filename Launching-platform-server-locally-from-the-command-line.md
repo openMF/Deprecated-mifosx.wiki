@@ -18,4 +18,4 @@ For client applications built on top of the platform see the https://github.com/
 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
-Also, see [MySQL database setup](https://github.com/keithwoodlock/mifosx/wiki/MySQL-Database-Setup) which also requires some actions if using a user/password different to root/mysql.
+Also, see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup) which also requires some actions if using a user/password different to root/mysql.
