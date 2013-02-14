@@ -4,11 +4,11 @@ This page lists out the instructions for getting started on mifosx for Developer
 
 ## Github & Git
 
-see [Github-&-Git](Github-&-Git)
+see [Github-&-Git](/wiki/Github-&-Git)
 
 ## Gradle Setup
 
-see [Gradle setup](https://github.com/keithwoodlock/mifosx/wiki/Gradle)
+see [Gradle setup](https://github.com/openMF/mifosx/wiki/Gradle)
 
 ## Eclipse Setup
 
