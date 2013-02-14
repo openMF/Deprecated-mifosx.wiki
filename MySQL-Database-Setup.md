@@ -40,4 +40,4 @@ Example of updating tenant with id 1 to use mifos/mifos as username/password for
 > WHERE id=1;
 
 
-see [Launching platform server locally from the command line](https://github.com/keithwoodlock/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
+see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
