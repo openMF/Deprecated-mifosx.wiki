@@ -43,7 +43,7 @@ We do this when using git on windows as all the files in the respository should 
 
 If you dont have a github account already then you need to [sign up](https://github.com/signup/free) and create one on on github.com (free accounts are fine).
 
-Once you have a github account, the next step is to *fork* https://github.com/keithwoodlock/mifosx.
+Once you have a github account, the next step is to *fork* https://github.com/openMF/mifosx.
 
 see https://help.github.com/articles/fork-a-repo for help on forking in github.
 
@@ -71,21 +71,21 @@ When a repository is cloned, it has a default remote called `origin` that points
 
 The easiest way is to use the https url:
 
-`git remote add upstream https://github.com/keithwoodlock/mifosx.git`
+`git remote add upstream https://github.com/openMF/mifosx.git`
 
 or if you have ssh set up you can use that url instead:
 
-`git remote add upstream git@github.com:keithwoodlock/mifosx.git`
+`git remote add upstream git@github.com:openMF/mifosx.git`
 
 ### Create a topic branch for each unique piece of work
 
 Its probably easiest if you create a new 'topic' branch on your forked repository for each unique piece of work rather than commit changes directly into master. Why? 
 
-It means you can work on something very specific, get it up to date and send a 'pull request', To move on to a seperate piece of work, you simply create a different branch. It might also make it easier to keep up to date with the keithwoodlock/mifosx repository as explained in next section.
+It means you can work on something very specific, get it up to date and send a 'pull request', To move on to a seperate piece of work, you simply create a different branch. It might also make it easier to keep up to date with the openMF/mifosx repository as explained in next section.
 
 ### Pull in upstream changes & Keeping your forked repository up to date.
 
-There will be development changes to the keithwoodlock/mifosx almost every day for the foreseeable future so its important to keep your fork of the software up to date with the latest changes.
+There will be development changes to the openMF/mifosx almost every day for the foreseeable future so its important to keep your fork of the software up to date with the latest changes.
 
 To pull in *upstream* changes from repository you forked:
 
