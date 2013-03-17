@@ -26,3 +26,10 @@ see [Launching platform server locally from the command line](https://github.com
 
 ### BindException Errors
 If you get the _java.net.BindException: Address already in use <null>:8080_ exception whilst running the gradle command inside the *mifosng-provider* directory, you may need to kill the process which is already using 8080 (`netstat -aon | grep 8080`).
+
+### Compilation issues in Eclipse after pulling latest code
+Addition of new dependencies in build.gradle after eclipsifying the project (https://github.com/openMF/mifosx/wiki/Eclipse) might cause compilation issues in Eclipse (since the .classpath file created by the gradle eclipse plugin is not updated with the details of the new dependencies)
+
+Re-running "gradle cleanEclipse eclipse" in the mifosng-provider directory and then refreshing the project in eclipse (right-click  on the project -> Refresh) would fix the same.
+
+You would also have to re-apply all project specific formatting preferences
