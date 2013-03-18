@@ -30,6 +30,14 @@ This should pick up on the *mifosng-provider* project you just 'eclipsified' in 
 
 Import [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing) to Eclipse using  File->Import->General->Preferences on Eclipse
 
+Right click on mifosng-provider project -> Java Code Style
+
+1. Ensure the Active profile selected for "Clean Up" is "mifosxdevprofile" 
+2. Ensure the Active profile selected for "Formatter" is "mifosxdevprojectformatter" 
+
+*Note:* You may need to reset the Active profiles for "Clean Up" and "Formatter" every time you "Eclipsify"
+the application
+
 ### Remote debugging through eclipse
 
 On the debugger (see menu icon that looks like a bug/spider), choose *Debug configurations...*
