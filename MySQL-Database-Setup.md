@@ -22,9 +22,9 @@ Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared
 Then apply the following files to this database;
 
 `mysql -u[user] -p[password] mifostenant-default < mifosng-db/0001a-mifosplatform-core-ddl-latest.sql`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0002-mifosx-base-reference-data-utf8`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0003-mifosx-permissions-and-authorisation-utf8`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0004-mifosx-core-reports-utf8`
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0002-mifosx-base-reference-data-utf8.sql`
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0003-mifosx-permissions-and-authorisation-utf8.sql`
+`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0004-mifosx-core-reports-utf8.sql`
 
 ### Important: If Using Different MySQL User/Password than what is configured
 
