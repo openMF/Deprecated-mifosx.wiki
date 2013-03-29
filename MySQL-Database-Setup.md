@@ -30,7 +30,7 @@ Then apply the following files to this database;
 
 **Note:** By default, the files you clone from repository for setting up mysql and launching the application from the commad line assume a database user/password of **root/mysql**. Its likely that you have a different database user/password on your development machine so you should do the following:
 
-1. Update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
+(a) Update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
 
 Example of updating tenant with id 1 to use mifos/somepassword as username/password for database connections.
 
@@ -42,6 +42,6 @@ Example of updating tenant with id 1 to use mifos/somepassword as username/passw
 > schema_password = 'somepassword'
 > WHERE id=1;
 
-2. Also, to connect to the mifosplatform-tenants database, mifosX refers to this file: **mifosx/mifosng-provider/src/test/resources/META-INF/context.xml**. You might need to change the credentials here too.  
+(b) Also, to connect to the mifosplatform-tenants database, mifosX refers to this file: **mifosx/mifosng-provider/src/test/resources/META-INF/context.xml**. You might need to change the credentials here too.  
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
