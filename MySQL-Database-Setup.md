@@ -4,7 +4,7 @@ Assuming you already have a version of MySql installed. To get started quickly y
 
 Mifos X has support for hosting multiple tenants so we use two database schemas:
 
-1. **mifosplatform-tenants:** which is responsible for persisting the tenant information which is used when deciding what schema each incoming request in the platform should route to.
+1. **mifosplatform-tenants:** which is responsible for persisting the tenant information which is used when deciding what schema each incoming request in the platform should route to. It acts as a registry which contains the details of all the tenant databases, and their connection information, which is used by MifosX to connect to the appropriate tenant.
 1. **mifostenant-default:** All tenant specific schemas follow the pattern *mifostenant-xxxx*, out of the box the *default* schema is used to represent a demo 
 
 ### Create schema/database named *mifosplatform-tenants*
@@ -32,15 +32,16 @@ Then apply the following files to this database;
 
 1. Update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
 
-Example of updating tenant with id 1 to use mifos/mifos as username/password for database connections.
+Example of updating tenant with id 1 to use mifos/somepassword as username/password for database connections.
 
 > UPDATE mifosplatform-tenants.tenants
 > SET
 > schema_server = 'localhost',
 > schema_server_port = '3306',
 > schema_username = 'mifos',
-> schema_password = 'mifos'
+> schema_password = 'somepassword'
 > WHERE id=1;
 
+2. Also, to connect to the mifosplatform-tenants database, mifosX refers to this file: **mifosx/mifosng-provider/src/test/resources/META-INF/context.xml**. You might need to change the credentials here too.  
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
