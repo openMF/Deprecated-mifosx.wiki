@@ -14,6 +14,10 @@ see [Gradle setup](https://github.com/openMF/mifosx/wiki/Gradle)
 
 see [Eclipse setup](https://github.com/openMF/mifosx/wiki/Eclipse)
 
+## IntellJ IDEA Setup
+
+see [IntelliJ Idea Setup](https://github.com/openMF/mifosx/wiki/IntellJ-IDEA-Setup)
+
 ## Database setup
 
 see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup)
@@ -21,6 +25,10 @@ see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-
 ## Launching platform server locally from the command line
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line)
+
+## Setting up Individual Lending UI Application Locally
+
+see [Setting up Individual Lending UI Application](https://github.com/openMF/mifosx-community-apps/wiki)
 
 ## Troubleshooting Help
 
