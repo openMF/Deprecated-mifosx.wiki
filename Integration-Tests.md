@@ -1,40 +1,29 @@
-**NEED OF INTEGRATION TEST :**
+### The Need for Integration Tests
 
-Integration Tests covers most of the application and do high value tests that are end to end.
-i.e. loan disbursal could check many different aspects
-These integration tests hits platform with API calls which hit common high-value parts, which test the server like a black box. 
-If these 9/10 tests run fine, we can have good level of confidence this platform is working. Once this safety net is place can go through more granular unit testing.
+Integration Tests covers most common, and high value end to end scenarios. For instance: loan disbursal integration test could check many different aspects of the system right from client creation, to loan creation, disbursal, Principal & Interest calculations, and approval workflow for loans. 
+ 
+Our aim is to have a low number (8-10) of high-value, high-coverage integration tests, so that we can have good level of confidence that MifosX platform is working fine. These integration tests hit the platform with REST API calls and treat the server as a black box. 
 
-Since UI is still in flux,we wrote tests to API to that do post/get to server. 
+We are using [REST_Assured](https://code.google.com/p/rest-assured/) library for writing the integration tests.
 
 ***
 
-**WHERE WILL I FIND INTEGRATION TESTS :**
+### Where Can you find the Integration Tests for MifosX
 
 You'll find all the integration tests placed in the following folder :
 
-_**/mifosng-provider/src/integrationTest/java/org.mifosplatform.integrationtests/**_
+`/mifosng-provider/src/integrationTest`
 
 ***
 
-**RUNNING THE INTEGRATION TEST :**
+### Running the Integration Tests
 
-For running the integration test, run the following command from the terminal:
+Run the following command from the terminal. This command will start tomcat in daemon mode and execute all integration tests:
 
-_**gradle integrationTest**_
-
-***
-
-**TESTING TECH STACK :**
-
-We are using **REST ASSURED** library for writing the integration tests.(https://code.google.com/p/rest-assured/)
-
-
-***
-
-**VIEWING THE TEST REPORTS:**
+`gradle integrationTest`
 
 You can see the test reports in the following file:
 
-**/mifosng-provider/build/reports/tests/index.html** 
+`/mifosng-provider/build/reports/tests/index.html`
+
  
