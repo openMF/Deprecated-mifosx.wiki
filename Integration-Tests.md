@@ -4,6 +4,8 @@ Integration Tests covers most common, and high value end to end scenarios. For i
  
 Our aim is to have a low number (8-10) of high-value, high-coverage integration tests, so that we can have good level of confidence that MifosX platform is working fine. These integration tests hit the platform with REST API calls and treat the server as a black box. 
 
+Sample scenarios for loan functionality are documented here: https://mifosforge.jira.com/wiki/display/MIFOSX/Integration+Test+Scenarios
+
 We are using [REST_Assured](https://code.google.com/p/rest-assured/) library for writing the integration tests.
 
 ***
