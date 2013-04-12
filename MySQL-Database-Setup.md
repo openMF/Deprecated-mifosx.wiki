@@ -2,6 +2,10 @@
 
 Assuming you already have a version of MySql installed. To get started quickly you can just setup the latest demo database.
 
+**Note:** For quick development, it is recommended that you set your MySQL root password to 'mysql'. For doing that you need to fire the following command:
+
+>  $ mysqladmin -u root -p 'oldpassword' password newpassword
+
 Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 1. **mifosplatform-tenants:** which is responsible for persisting the tenant information which is used when deciding what schema each incoming request in the platform should route to. It acts as a registry which contains the details of all the tenant databases, and their connection information, which is used by MifosX to connect to the appropriate tenant.
@@ -11,20 +15,21 @@ Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 > create database \`mifosplatform-tenants\`;
 
-Then apply file; mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql
+Then run the following gradle command to create tables and fill it with data for connecting to the tenant db. All gradle commands should be executed from mifosng-provider directory.
 
-`mysql -u[user] -p[password] mifosplatform-tenants < mifosng-db/multi-tenant-demo-backups/0001-mifos-platform-shared-tenants.sql` 
+> gradle migrateTenantListDB -PdbName=mifosplatform-tenants
 
 ### Create schema/database named *mifostenant-default*
 
 > create database \`mifostenant-default\`;
 
-Then apply the following files to this database;
+You don't need to run any SQL scripts for this database. When you start MifosX tomcat server, it will auto upgrade your DB. Still, in case you would like to populate the DB from command line, you can execute the following gradle command from inside the mifosng-provider directory:
 
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0001a-mifosplatform-core-ddl-latest.sql`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0002-mifosx-base-reference-data-utf8.sql`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0003-mifosx-permissions-and-authorisation-utf8.sql`
-`mysql -u[user] -p[password] mifostenant-default < mifosng-db/0004-mifosx-core-reports-utf8.sql`
+> gradle migrateTenantDB -PdbName=mifostenant-default
+
+If you would like to see the state of your DB migrations, you can run the following command (which internally uses [Flyway](http://flywaydb.org/)):
+
+> gradle showTenantDBInfo -PdbName=mifostenant-default
 
 ### Important: If Using Different MySQL User/Password than what is configured
 
