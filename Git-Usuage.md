@@ -56,4 +56,4 @@ in keithwoodlock/mifosx:
 `git push origin master` # Push your newly-merged branch back to GitHub
 
 ## Changing details of last commit 
-`git commit -m "change message associated with commit (due to typo)" --author="Keith Woo <keithwoo@somewhere.com>"`
+`git commit --amend -m "change message associated with commit (due to typo)" --author="Keith Woo <keithwoo@somewhere.com>"`
