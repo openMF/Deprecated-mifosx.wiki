@@ -1,6 +1,6 @@
 ## Database setup
 
-Assuming you already have a version of MySql installed. To get started quickly you can just setup the latest demo database.
+Assuming you already have a version of MySql (or MariaDB) installed. To get started quickly you can just setup the latest demo database.
 
 **Note:** For quick development, it is recommended that you set your MySQL root password to 'mysql'. For doing that you need to fire the following command:
 
