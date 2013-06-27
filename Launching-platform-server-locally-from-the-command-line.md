@@ -12,7 +12,7 @@ The server part of application logs to: `mifosng-provider\build\tmp\tomcatRunWar
 
 You should be able to log into platform with Username: **mifos** and Password: **password**.
 
-For client applications built on top of the platform see the https://github.com/keithwoodlock/mifosx-community-apps repository.
+For client applications built on top of the platform see the https://github.com/openMF/mifosx-community-apps/wiki repository.
 
 ### If Using Different MySQL User/Password than what is configured
 
