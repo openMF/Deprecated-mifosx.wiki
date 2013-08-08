@@ -50,3 +50,7 @@ Example of updating tenant with id 1 to use mifos/somepassword as username/passw
 (b) Also, to connect to the mifosplatform-tenants database, mifosX refers to this file: **mifosx/mifosng-provider/src/test/resources/META-INF/context.xml**. You might need to change the credentials here too.  
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
+
+### Tips & Tricks
+
+While normally this isn't needed, it may be useful in certain situations to completely delete the DB content and restart from scratch; this can be done using: gradle flcwayClean. This and other useful Gradle commands can be found using: gradle tasks.  (Thanks to Andreas Weigel for the tip.)
