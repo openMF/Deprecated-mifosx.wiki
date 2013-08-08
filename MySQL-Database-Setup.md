@@ -53,4 +53,4 @@ see [Launching platform server locally from the command line](https://github.com
 
 ### Tips & Tricks
 
-While normally this isn't needed, it may be useful in certain situations to completely delete the DB content and restart from scratch; this can be done using: gradle flcwayClean. This and other useful Gradle commands can be found using: gradle tasks.  (Thanks to Andreas Weigel for the tip.)
+While normally this isn't needed, it may be useful in certain situations to completely delete the DB content and restart from scratch; this can be done using: gradle flywayClean. This and other useful Gradle commands can be found using: gradle tasks.  (Thanks to Andreas Weigel for the tip.)
