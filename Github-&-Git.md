@@ -77,6 +77,12 @@ or if you have ssh set up you can use that url instead:
 
 `git remote add upstream git@github.com:openMF/mifosx.git`
 
+### Master and Develop branches
+
+By default when using git you will always have a branch named 'master'. On mifos we use another branch for any current development which we want to put in the next release. It is called 'develop'. You should checkout this branch also.
+ - master: represents the latest stable release of mifos
+ - develop: represents the bleeding edge development changes planned for next release of mifos. 
+
 ### Create a topic branch for each unique piece of work
 
 Its probably easiest if you create a new 'topic' branch on your forked repository for each unique piece of work rather than commit changes directly into master or our special develop branch. Why? 
