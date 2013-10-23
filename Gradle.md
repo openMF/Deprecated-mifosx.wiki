@@ -14,10 +14,8 @@ This will take care of the gradle version required for the build
 
 ### Configure remote debugging
 
-`set DEFAULT_JVM_OPTS=`
+add this in your gradle.properties
 
-to
-
-`set DEFAULT_JVM_OPTS=-Xdebug -Xrunjdwp:transport=dt_socket,address=8005,server=y,suspend=n`
+`org.gradle.jvmargs=-Xdebug -Xrunjdwp:transport=dt_socket,address=8005,server=y,suspend=n`
 
 **Note:** This is better than putting remote debugging JVM parameters into JAVA_OPTS.
