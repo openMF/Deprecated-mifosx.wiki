@@ -25,11 +25,11 @@ Then run the following gradle command to create tables and fill it with data for
 
 You don't need to run any SQL scripts for this database. When you start MifosX tomcat server, it will auto upgrade your DB. Still, in case you would like to populate the DB from command line, you can execute the following gradle command from inside the mifosng-provider directory:
 
-> gradle migrateTenantDB -PdbName=mifostenant-default
+> ./gradlew migrateTenantDB -PdbName=mifostenant-default
 
 If you would like to see the state of your DB migrations, you can run the following command (which internally uses [Flyway](http://flywaydb.org/)):
 
-> gradle showTenantDBInfo -PdbName=mifostenant-default
+> ./gradlew showTenantDBInfo -PdbName=mifostenant-default
 
 ### Important: If Using Different MySQL User/Password than what is configured
 
