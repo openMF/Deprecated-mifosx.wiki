@@ -26,6 +26,9 @@ This should pick up on the *mifosng-provider* project you just 'eclipsified' in 
 
 *Note:* You may see eclipse warning to do with 'Serializable'. Goto Window->Preferences->Java->Compiler->Errors/Warnings. In the Potential programming problems section choose 'ignore' for 'Serializable class without serialVersionUID:' option.
 
+Alternatively you can use gradle tooling for eclipse
+http://dist.springsource.com/release/TOOLS/gradle 
+
 ### Apply Project preferences to Eclipse
 
 Import [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing) to Eclipse using  File->Import->General->Preferences on Eclipse
