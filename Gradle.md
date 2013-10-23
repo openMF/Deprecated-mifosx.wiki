@@ -1,26 +1,18 @@
 ## Gradle Setup
 
-### Gradle 1.0 or later Installed
+Always run gradle using gradle wrapper
 
-Download gradle from www.gradle.org, be sure to following instructions for installation at http://gradle.org/docs/current/userguide/installation.html
+``./gradlew or gradlew.bat``
 
-Test gradle installation:
-
-`gradle -version`
-
-This should output some information about version of gradle you are using. It must be the 1.0 release version at a minimum.
+This will take care of the gradle version required for the build
 
 **Important environment variables of interest:**
 
-`GRADLE_HOME e.g. C:\dev\gradle-1.0`
-
-`JAVA_HOME e.g. C:\dev\java\jdk6_u30`
+`JAVA_HOME e.g. C:\dev\java\jdk7_u45`
 
 `JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
 
-### Configure gradle.bat or gradle.sh to support remote debugging
-
-In *GRADLE_HOME/bin*, edit the gradle.bat/gradle.sh (depending on OS) and update the line near top of file from
+### Configure remote debugging
 
 `set DEFAULT_JVM_OPTS=`
 
