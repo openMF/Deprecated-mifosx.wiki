@@ -4,7 +4,7 @@
 
 Open up a terminal/command prompt.
 
-On terminal, move into the *mifosng-provider* directory and execute `gradle clean tomcatRunWar`
+On terminal, move into the *mifosng-provider* directory and execute `./gradlew clean tomcatRunWar`
 
 If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
 
