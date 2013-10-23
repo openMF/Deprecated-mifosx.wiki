@@ -6,11 +6,11 @@ Instructions for using eclipse for development on mifosx.
 
 * Move into the *mifosng-provider* directory.
 
-Execute the following: `gradle clean cleanEclipse eclipse`
+Execute the following: `./gradlew clean cleanEclipse eclipse`
 
-when this finishes do `gradle clean war`
+when this finishes do `./gradlew clean war`
 
-*Note:* `gradle tasks` shows all tasks that can be executed in each directory.
+*Note:* `./gradlew tasks` shows all tasks that can be executed in each directory.
 
 ### Import project into eclipse
 
