@@ -17,7 +17,7 @@ Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 Then run the following gradle command to create tables and fill it with data for connecting to the tenant db. All gradle commands should be executed from mifosng-provider directory.
 
-> gradle migrateTenantListDB -PdbName=mifosplatform-tenants
+> ./gradlew migrateTenantListDB -PdbName=mifosplatform-tenants
 
 ### Create schema/database named *mifostenant-default*
 
