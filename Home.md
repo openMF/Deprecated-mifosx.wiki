@@ -26,6 +26,9 @@ see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line)
 
+## Setting up Community UI Application Locally
+see [Setting up Community UI Application Locally](https://github.com/openMF/community-app)
+
 ## Setting up Individual Lending UI Application Locally
 
 see [Setting up Individual Lending UI Application](https://github.com/openMF/mifosx-community-apps/wiki)
