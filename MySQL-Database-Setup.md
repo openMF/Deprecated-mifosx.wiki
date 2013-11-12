@@ -6,6 +6,12 @@ Assuming you already have a version of MySql (or MariaDB) installed. To get star
 
 >  $ mysqladmin -u root -p 'oldpassword' password newpassword
 
+OR (if you don't have any password already)
+
+>update mysql.user SET password=PASSWORD('newpassword') WHERE user ='root';
+then 
+>flush privileges;
+
 Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 1. **mifosplatform-tenants:** which is responsible for persisting the tenant information which is used when deciding what schema each incoming request in the platform should route to. It acts as a registry which contains the details of all the tenant databases, and their connection information, which is used by MifosX to connect to the appropriate tenant.
