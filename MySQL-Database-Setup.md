@@ -11,7 +11,6 @@ Assuming you already have a version of MySql (or MariaDB) installed. To get star
 
 
 >  mysql>update mysql.user SET password=PASSWORD('newpassword') WHERE user ='root';
-   then 
 >  mysql>flush privileges;
 
 Mifos X has support for hosting multiple tenants so we use two database schemas:
