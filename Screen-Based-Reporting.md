@@ -50,12 +50,6 @@ They are:
 
 Some standard reports are set up with the installation data but the metadata can be added to and altered in order to add more parameters, reports, and report categorisations.
 
-**TODO**
-
-List of standard reports not settled yet.
-
-Maintenance pages for reports and parameters not yet developeed.  Important to all admin users to have a structured way to extend the reporting functionality but can also be done using a MySql GUI tool or ms-access etc.
-
 
 ## REST api 
 
