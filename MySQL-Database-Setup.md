@@ -1,6 +1,6 @@
 ## Database setup
 
-Assuming you already have a version of MySql (or MariaDB) installed. To get started quickly you can just setup the latest demo database. If you are using Mac-OS, and want to install MySQL, follow the instructions mentioned here: [https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS](https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS)
+Assuming you already have a version of MySql (or MariaDB) installed. To get started quickly you can just setup the latest demo database. If you are using Mac-OS, and want to install MySQL, follow the instructions mentioned here: [https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS](https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS). Then come back here, and follow the remaining configuration steps mentioned below.
 
 **Note:** For quick development, it is recommended that you set your MySQL root password to 'mysql'. For doing that you need to fire the following command:
 
