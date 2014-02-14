@@ -1,18 +1,22 @@
 ## Database setup
 
-Assuming you already have a version of MySql (or MariaDB) installed. To get started quickly you can just setup the latest demo database. If you are using Mac-OS, and want to install MySQL, follow the instructions mentioned here: [https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS](https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS). Then come back here, and follow the remaining configuration steps mentioned below.
+Assuming you already have a version of MySql (or MariaDB) installed. To get started quickly you can just setup the latest demo database. 
 
-**Note:** For quick development, it is recommended that you set your MySQL root password to 'mysql'. For doing that you need to fire the following command:
+If you are using Mac-OS, and want to install MySQL, follow the instructions mentioned here: [https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS](https://github.com/openMF/mifosx/wiki/Installing-MySQL-on-Mac-OS). Then come back here, and follow the remaining configuration steps mentioned below.
 
->  $ mysqladmin -u root -p 'oldpassword' password newpassword
+Please first check if your MySql (or MariaDB) 'root' user has the default 'mysql' password (this is the default on a fresh installation; on Linux at least):
 
+    $ mysql -u root -pmysql
+    mysql> 
+
+**Note:** For quick development, unless it's already the case, it is recommended that you change your MySQL 'root' user password to 'mysql'. For doing that you need to fire the following command:
+
+    $ mysqladmin -u root -p 'oldpassword' password newpassword
 
 **OR (If you don't have any password already for Root login as Root then follow the instructions)**
 
-
->  mysql>update mysql.user SET password=PASSWORD('newpassword') WHERE user ='root';
-
->  mysql>flush privileges;
+    mysql> update mysql.user SET password=PASSWORD('newpassword') WHERE user ='root';
+    mysql> flush privileges;
 
 Mifos X has support for hosting multiple tenants so we use two database schemas:
 
@@ -21,11 +25,12 @@ Mifos X has support for hosting multiple tenants so we use two database schemas:
 
 ### Create schema/database named *mifosplatform-tenants*
 
-> create database \`mifosplatform-tenants\`;
+    $ mysql -u root -pmysql
+    mysql> create database \`mifosplatform-tenants\`;
 
 Then run the following gradle command to create tables and fill it with data for connecting to the tenant db. All gradle commands should be executed from mifosng-provider directory.
 
-> ./gradlew migrateTenantListDB -PdbName=mifosplatform-tenants
+    $ ./gradlew migrateTenantListDB -PdbName=mifosplatform-tenants
 
 ### Create schema/database named *mifostenant-default*
 
@@ -33,11 +38,11 @@ Then run the following gradle command to create tables and fill it with data for
 
 You don't need to run any SQL scripts for this database. When you start MifosX tomcat server, it will auto upgrade your DB. Still, in case you would like to populate the DB from command line, you can execute the following gradle command from inside the mifosng-provider directory:
 
-> ./gradlew migrateTenantDB -PdbName=mifostenant-default
+    $ ./gradlew migrateTenantDB -PdbName=mifostenant-default
 
 If you would like to see the state of your DB migrations, you can run the following command (which internally uses [Flyway](http://flywaydb.org/)):
 
-> ./gradlew showTenantDBInfo -PdbName=mifostenant-default
+    $ ./gradlew showTenantDBInfo -PdbName=mifostenant-default
 
 ### Important: If Using Different MySQL User/Password than what is configured
 
@@ -47,13 +52,13 @@ If you would like to see the state of your DB migrations, you can run the follow
 
 Example of updating tenant with id 1 to use mifos/somepassword as username/password for database connections.
 
-> UPDATE mifosplatform-tenants.tenants
-> SET
-> schema_server = 'localhost',
-> schema_server_port = '3306',
-> schema_username = 'mifos',
-> schema_password = 'somepassword'
-> WHERE id=1;
+    UPDATE mifosplatform-tenants.tenants
+    SET
+    schema_server = 'localhost',
+    schema_server_port = '3306',
+    schema_username = 'mifos',
+    schema_password = 'somepassword'
+    WHERE id=1;
 
 (b) Also, to connect to the mifosplatform-tenants database, mifosX refers to this file: **mifosx/mifosng-provider/src/test/resources/META-INF/context.xml**. You might need to change the credentials here too.  
 
