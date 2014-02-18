@@ -17,3 +17,5 @@ To install MySQL on Mac OS, perform the following steps:
 `./bin/mysql -u root -p`
 
 That is it. Your mySQL installation is ready. 
+
+**Note**: To stop MySQL you can use the command `./bin/mysqladmin shutdown -u root -p`
