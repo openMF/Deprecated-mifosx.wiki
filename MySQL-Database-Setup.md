@@ -48,7 +48,14 @@ If you would like to see the state of your DB migrations, you can run the follow
 
 **Note:** By default, the files you clone from repository for setting up mysql and launching the application from the commad line assume a database user/password of **root/mysql**. Its likely that you have a different database user/password on your development machine so you should do the following:
 
-(a) Update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
+(a) If you have **not** run the command `$ ./gradlew migrateTenantListDB -PdbName=mifosplatform-tenants` yet, open the **mifosng-db/mifospltaform-tenants-first-time-install.sql** file ,find the following line. 
+
+`INSERT INTO 'tenants' VALUES 
+(1,'default','default','mifostenant-default','Asia/Kolkata',NULL,NULL,NULL,NULL,'localhost','3306','root','mysql',1,5,30000,1,60,1,50,1,40,20,10,60,34000,60000);`
+
+And then replace the entries of **root** and **mysql** with the appropriate values for username and password.
+
+**else** if you ran the command `$ ./gradlew migrateTenantListDB -PdbName=mifosplatform-tenants` and it failed, update the *schema settings* associated with each entry in the `mifosplatform-tenants` database for example:
 
 Example of updating tenant with id 1 to use mifos/somepassword as username/password for database connections.
 
