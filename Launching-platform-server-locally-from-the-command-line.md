@@ -28,5 +28,3 @@ If you get an OutOfMemory Error, or a Perm Gen Error, then you can increate the 
 **Note:** When launching the platform from the command line for developement, the user/password used for the database is root/mysql. If your root user password for mysql is different, you should change the password in the file `mifosng-provider/src/test/resources/META-INF/context.xml`
 
 Also, see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup) which also requires some actions if using a user/password different to root/mysql.
-
-And, make sure that the **mysqlUser** and **mysqlPassword** entries in the **build.graddle** are properly set.
