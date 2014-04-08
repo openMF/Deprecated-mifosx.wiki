@@ -71,6 +71,8 @@ Example of updating tenant with id 1 to use mifos/somepassword as username/passw
 
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line) for actions required for launching platform locally from the command line.
 
+(c) The properties **project.ext.mysqlUser** and **project.ext.mysqlPassword** in **mifosx/mifosng-provider/build.gradle** should be updated to reflect your credentials.
+
 ### Tips & Tricks
 
 While normally this isn't needed, it may be useful in certain situations to completely delete the DB content and restart from scratch; this can be done using: gradle flywayClean. This and other useful Gradle commands can be found using: gradle tasks.  (Thanks to Andreas Weigel for the tip.)
