@@ -1,3 +1,3 @@
 Having a large number of open pull requests that cannot be merged in the immediate future makes it harder for maintainers to focus on issues of immediate significance. In an effort to streamline this workflow, many pull requests which of long term significance are also closed off on a regular basis, such PR's that need to be revisited in a later point in time are listed here. 
 
-* Add support for MariaDB as part of MIFOSX-409 : Add support for MariaDB as part of MIFOSX-409
+* Add support for MariaDB as part of MIFOSX-409 : https://github.com/openMF/mifosx/pull/616
