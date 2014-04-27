@@ -3,3 +3,4 @@ Having a large number of open pull requests that cannot be merged in the immedia
 * Add support for MariaDB as part of MIFOSX-409 : https://github.com/openMF/mifosx/pull/616
 * Loan purpose categorization for for loan products :https://github.com/openMF/mifosx/pull/718
 * A New repayment strategy for loans : https://github.com/openMF/mifosx/pull/673
+* Associated offices to Loan Products : https://github.com/openMF/mifosx/pull/765
