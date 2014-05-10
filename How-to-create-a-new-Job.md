@@ -4,6 +4,6 @@
 
 3. Create a new Liquibase DB migration script include something like:
 
-    INSERT INTO `job` (`name`, `display_name`, `cron_expression`, `create_time`, `task_priority`) VALUES ('NEW_JOB', 'This does my thing', '0 0 0 1/1 * ? *', now(), 5);
+`INSERT INTO job (name, display_name, cron_expression, create_time, task_priorit) VALUES ('NEW_JOB', 'This does my thing', '0 0 0 1/1 * ? *', now(), 5);`
 
 4. TODO how to write a test
