@@ -1,4 +1,4 @@
-1. [I am unable to login to the Community App, I get an Error message saying "Please try again, your credentials are not valid">](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
+1. [I am unable to login to the Community App Or I get an Error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
 1. How Do I create a new Tenant on MifosX
 
 
@@ -8,14 +8,18 @@ This error is usually encountered when the MifosX platform server you are trying
 Troubleshoot the same as follows:
 ## Cross check your credentials
 The default username/password are mifos/password
-## Ensure the platform you are trying to connect to is up and running
+## Ensure the platform is running
 Try connecting to the Mifos platform with the default credentials and ensure that you get a JSON response
 Ex: https://localhost:8443/mifosng-provider/api/v1/clients?tenantIdentifier=default&pretty=true
 ## Search for errors in the Tomcat Log 
 
 Some of the most commonly found errors are
 ### Incorrect Database Credentials
-You would see an error log similar to 
+If  you see an error log similar to 
 
 `Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcTenantDetailsService' defined in file [C:\Tomcat7\apache-tomcat-7.0.53\webapps\mifosng-provider-jpa-pu\WEB-INF\classes\org\mifosplatform\infrastructure\security\service\JdbcTenantDetailsService.class]: Unsatisfied dependency expressed through constructor argument with index 0 of type [javax.sql.DataSource]: : No qualifying bean of type [javax.sql.DataSource] found for dependency: expected at least 1 bean which qualifies as autowire candidate for this dependency. Dependency annotations: {@org.springframework.beans.factory.annotation.Qualifier(value=tenantDataSourceJndi)}; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type [javax.sql.DataSource] found for dependency: expected at least 1 bean which qualifies as autowire candidate for this dependency. Dependency annotations: {@org.springframework.beans.factory.annotation.Qualifier(value=tenantDataSourceJndi)}
             at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:738) ~[spring-beans-3.2.5.RELEASE.jar:3.2.5.RELEASE]`
+
+Verify the following
+
+* [MySQL connection are correctly updated in server.xml of tomcat](https://github.com/openMF/mifosx/blob/develop/INSTALL.md#235-update-tomcat-configuration-files-for-ssl-compression-and-jndi-connection-to-mysql)
