@@ -131,4 +131,4 @@ or you can also **reset** your latest commits and re-commit as one as follows:
 
 `git reset HEAD~2`       ... reset last two commits (uncommits all changes in last two commits back to local changes)
 
-`git status` should should last two commits as uncommitted again, then simply re-commit `git commit -a -m "my commit message"`
+`git status` should show last two commits as uncommitted again, then simply re-commit `git commit -a -m "my commit message"`
