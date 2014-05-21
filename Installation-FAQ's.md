@@ -23,3 +23,4 @@ If  you see an error log similar to
 Verify the following
 
 * [MySQL connection are correctly updated in server.xml of tomcat](https://github.com/openMF/mifosx/blob/develop/INSTALL.md#235-update-tomcat-configuration-files-for-ssl-compression-and-jndi-connection-to-mysql)
+* 
