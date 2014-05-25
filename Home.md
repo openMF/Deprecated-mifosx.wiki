@@ -2,6 +2,10 @@
 
 This page lists out the instructions for getting started on mifosx for Developers.
 
+## MifosX Vagrant Box
+
+You can choose to setup Vagrant VM, or follow the steps below to setup MifosX directly on your local box. For Vagrant VM, follow these steps: [MifosX Vagrant VM](https://github.com/openMF/mifosx/wiki/MifosX-Vagrant-Box-Setup)
+
 ## Github & Git
 
 see [Github-&-Git](https://github.com/openMF/mifosx/wiki/Github-&-Git)
