@@ -1,5 +1,6 @@
 1. [I am unable to login to the Community App Or I get an Error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
 1. How Do I create a new Tenant on MifosX
+1. [I encounter an out of Memory Error (the log file shows a message simmilar to "Exception in thread "http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
 
 
 # Unable to login to the Community App
@@ -23,4 +24,13 @@ If  you see an error log similar to
 Verify the following
 
 * [MySQL connection are correctly updated in server.xml of tomcat](https://github.com/openMF/mifosx/blob/develop/INSTALL.md#235-update-tomcat-configuration-files-for-ssl-compression-and-jndi-connection-to-mysql)
-* 
+* [TODO] Add details of possible mysql credentials issues in platform and tenant schemas...
+
+# Out of Memory Error
+
+If you see an error similar to 
+`http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space`
+
+you would have to increase the permgen space for tomcat. There are a number fo ways of doing the same, the simplest being seeting the size in an environment variable called JAVA_OPTS
+
+Ex:  JAVA_OPTS = -Xms1024M -Xmx1024M -XX:MaxPermSize=256m
