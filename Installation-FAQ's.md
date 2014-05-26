@@ -31,6 +31,6 @@ Verify the following
 If you see an error similar to 
 `http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space`
 
-you would have to increase the permgen space for tomcat. There are a number fo ways of doing the same, the simplest being seeting the size in an environment variable called JAVA_OPTS
+you would have to increase the permgen space for tomcat. There are a number fo ways of doing the same, the simplest being setting the size in an environment variable called JAVA_OPTS
 
 Ex:  JAVA_OPTS = -Xms1024M -Xmx1024M -XX:MaxPermSize=256m
