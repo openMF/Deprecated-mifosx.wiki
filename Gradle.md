@@ -1,18 +1,16 @@
 ## Gradle Setup
 
-You do not need to install Gradle. Gradle Wrapper takes care of that. 
+You do not need to install Gradle. Gradle Wrapper (present in the platform codebase under https://github.com/openMF/mifosx/tree/master/mifosng-provider) takes care of that. 
 
 ``./gradlew or gradlew.bat``
 
-This will take care of the gradle version required for the build, and it will download the needed gradle libraries from the internet. 
-
-**Important environment variables of interest:**
+However, do ensure that you have the following environment variables setup
 
 `JAVA_HOME e.g. C:\dev\java\jdk7_u45`
 
 `JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
 
-### Configure remote debugging
+### Optionally Configure remote debugging
 
 Add this in your gradle.properties
 
