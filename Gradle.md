@@ -1,6 +1,6 @@
 ## Gradle Setup
 
-You do not need to install Gradle. Gradle Wrapper (present in the platform codebase under https://github.com/openMF/mifosx/tree/master/mifosng-provider) takes care of that. 
+You do not need to install Gradle. Gradle Wrapper (present in the platform codebase under https://github.com/openMF/mifosx/tree/master/mifosng-provider) takes care of the same. 
 
 ``./gradlew or gradlew.bat``
 
