@@ -33,6 +33,10 @@ If you want to try the vagrant box, here are the steps:
 
 12. This should start your vagrant box. If it prints an error (or does not map shared folder) then try deleting the `/etc/udev/rules.d/70-persistent-net.rules` file from inside vagrant (by doing a ‘vagrant ssh’ command to go in).
 13. Once vagrant is up, you should be able to `vagrant ssh` into the box, and go to `/Project` folder where you will see all your code. You can compile and run the server now from inside the vagrant VM.
-14. You can open your Firefox browser on the host machine, and open the file: `community-app/app/index.html` to browse the app. If it doesn’t work, then go into your vagrant box, and into community-app folder, and run: `bower install` and `npm install` and then try again.
-15. To halt your vagrant, run `vagrant halt`.
-16. If you mess up your vagrant box, you can always fire `vagrant destroy` and start afresh with `vagrant up`. 
+14. Shut down the firewall by executing the command (one time): 
+
+    > sudo service iptables stop
+
+15. You can open your Firefox browser on the host machine, and open the file: `community-app/app/index.html` to browse the app. If it doesn’t work, then go into your vagrant box, and into community-app folder, and run: `bower install` and `npm install` and then try again.
+16. To halt your vagrant, run `vagrant halt`.
+17. If you mess up your vagrant box, you can always fire `vagrant destroy` and start afresh with `vagrant up`. 
