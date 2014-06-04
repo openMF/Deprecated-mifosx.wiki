@@ -10,11 +10,15 @@ However, do ensure that you have the following environment variables setup
 
 `JAVA_OPTS e.g. -Xms512m -Xmx512m -XX:MaxPermSize=512m`
 
-### Optionally Configure remote debugging
+### Remote debugging and other default settings
+_Note: These variables are already configured in gradlew.bat (windows) and gradlew (*nix), no action is required unless you wish to change the defaults_
 
-Add this in your gradle.properties
+Remote debugging is enabled at port 8005 as follows: 
+`DEFAULT_JVM_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,address=8005,server=y,suspend=n"`
 
-`org.gradle.jvmargs=-Xdebug -Xrunjdwp:transport=dt_socket,address=8005,server=y,suspend=n`
+Java Opts are set as follows
+`JAVA_OPTS="-Xms512m -Xmx512m -XX:PermSize=256m -XX:MaxPermSize=512m"`
+
 
 **Note:** This is better than putting remote debugging JVM parameters into JAVA_OPTS.
 
