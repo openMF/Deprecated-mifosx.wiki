@@ -25,7 +25,20 @@ If  you see an error log similar to
 Verify the following
 
 * [MySQL connection are correctly updated in server.xml of tomcat](https://github.com/openMF/mifosx/blob/develop/INSTALL.md#235-update-tomcat-configuration-files-for-ssl-compression-and-jndi-connection-to-mysql)
-* [TODO] Add details of possible mysql credentials issues in platform and tenant schemas...
+
+If you see and error similar to
+`Exception sending context initialized event to listener instance of class org.sp
+ringframework.web.context.ContextLoaderListener
+org.springframework.beans.factory.BeanCreationException: Error creating bean wit
+h name 'tenantDatabaseUpgradeService': Invocation of init method failed; nested
+exception is org.springframework.jdbc.CannotGetJdbcConnectionException: Could no
+t get JDBC Connection; nested exception is org.apache.tomcat.dbcp.dbcp.SQLNested
+Exception: Cannot create PoolableConnectionFactory (Access denied for user 'root
+'@'localhost' (using password: YES))`
+
+Verify the following
+* The table "tenants" in "mifosplatform-tenants" has a row for "mifostenant-default". If your database credentials are not "root" and  "mysql", update the same accordingly in this row
+* Verify that you have created a database called `mifostenant-default`
 
 # Out of Memory Error
 
