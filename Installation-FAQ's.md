@@ -2,7 +2,7 @@
 1. [How Do I create a new Tenant on MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#how-to-create-new-tenant)
 1. [I encounter an out of Memory Error (the log file shows a message simmilar to "Exception in thread "http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
-1. [I am currently using MifosX 1.23 version and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-MifosX
+1. [I am currently using MifosX 1.23 version and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-MifosX)
 
 
 # Unable to login to the Community App
