@@ -2,6 +2,7 @@
 1. [How Do I create a new Tenant on MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#how-to-create-new-tenant)
 1. [I encounter an out of Memory Error (the log file shows a message simmilar to "Exception in thread "http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
+1. [I am currently using MifosX 1.23 version and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-MifosX
 
 
 # Unable to login to the Community App
@@ -56,3 +57,20 @@ https://www.youtube.com/watch?v=JgTJCiyOsIQ
 or 
 You can refer the following link
 https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
+
+# Upgrading MifosX to the Latest Version
+
+Please Go through the following steps:
+
+1) Download the latest version from the below link(Note that below link is showing the latest version MifosX 1.24, at this point of time)
+http://sourceforge.net/projects/mifos/files/Mifos%20X/
+
+It will be the zipped file and you need to unzip it in any required drive/folder.
+
+2) Please Delete the "mifosng-provider.war" file present in the tomcat/webapps folder and copy the new "mifosng-provider.war" file from downloaded latest MifosX  and paste it in tomcat/webapps folder.
+
+3) Please delete the "community-app" and "api-docs" folders from \tomcat\webapps\ROOT folder and copy the same folders from downloaded latest MifosX and paste them in tomcat\webapps\ROOT folder.
+
+4) Finally, delete the "mifosng-provider" folder present in the \tomcat\webapps folder and restart the tomcat Server. 
+
+That's it!! You'll be welcomed to the latest version of MifosX
