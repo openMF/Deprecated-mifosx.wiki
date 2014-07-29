@@ -51,3 +51,8 @@ Ex:  JAVA_OPTS = -Xms1024M -Xmx1024M -XX:MaxPermSize=256m
 
 # Adding custom reports
 Refer http://www.youtube.com/watch?v=tk7uyjAM37U
+Or
+https://www.youtube.com/watch?v=JgTJCiyOsIQ
+or 
+You can refer the following link
+https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
