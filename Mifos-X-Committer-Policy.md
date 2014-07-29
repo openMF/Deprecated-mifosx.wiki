@@ -12,7 +12,7 @@ That nomination must be seconded by all existing committers before the same can 
 
 Once accepted, the committer page will be updated and the nominee will be added to the committer mailing list.
 
-# Committer Nomination pre-requisites
+# Nomination pre-requisites
 
 Potential Committers are expected to have built up core knowledge about the architecture, the code base, the governance, and the spirit of Mifos X.
 
