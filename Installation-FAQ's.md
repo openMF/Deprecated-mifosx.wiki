@@ -57,7 +57,7 @@ or
 You can refer the following link
 https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
 
-# Upgrading-MifosX-to-the-Latest-Version
+[#Upgrading-MifosX-to-the-Latest-Version](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#Upgrading-MifosX-to-the-Latest-Version)
 
 Please Go through the following steps:
 
