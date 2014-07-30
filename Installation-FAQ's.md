@@ -57,7 +57,7 @@ or
 You can refer the following link
 https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
 
-# Upgrading MifosX to the Latest Version
+# Upgrading MifosX To The Latest Version
 
 Please Go through the following steps:
 
