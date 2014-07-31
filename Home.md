@@ -38,6 +38,9 @@ see [Setting up Community UI Application Locally](https://github.com/openMF/comm
 ## Contribution Checklist
 see [Contribution Guidelines](https://github.com/openMF/mifosx/blob/develop/Contributing.md)
 
+## Running Integration Tests
+see [Running Integration Tests](https://github.com/openMF/mifosx/wiki/Running-Integration-tests)
+
 ## Troubleshooting Help
 
 ### BindException Errors
