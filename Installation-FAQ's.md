@@ -3,9 +3,9 @@
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 1. [I am currently using MifosX 1.23 version as local installation and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 
-1. [I have installed MifosX locally in my machine. I run tomcat and got the following error.
+1. [I have installed MifosX locally in my machine. I run tomcat and got the following error,]
  `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
-java.io.IOException: Keystore was tampered with, or password was incorrect`]
+java.io.IOException: Keystore was tampered with, or password was incorrect`
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -76,3 +76,12 @@ It will be the zipped file and you need to unzip it in any required drive/folder
 4) Finally, delete the "mifosng-provider" folder present in the \tomcat\webapps folder and restart the tomcat Server. 
 
 That's it!! You'll be welcomed to the latest version of MifosX
+
+# Keystore file is tampered or Password is incorrect
+(Assuming you already know how to generate keystore file or if you don't know, please refer the following link,
+http://tomcat.apache.org/tomcat-7.0-doc/ssl-howto.html#Configuration)
+There are mainly two reasons for this error.(other reasons may exist)
+
+1) You have generated a .keystore file but you haven't set its right path in the server.xml file which is present in the \tomcat\conf. Most of the time, .keystore file is generated in your home directory or you can put it in some other directories too, but ensure that you have set the right path for .keystore file in server.xml file and also remember the password you've given while generating .keystore file.
+
+2)You might have given wrong password in the server.xml file, (ie "keystorepass")
