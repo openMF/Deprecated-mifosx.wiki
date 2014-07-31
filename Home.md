@@ -35,6 +35,9 @@ see [Launching platform server locally from the command line](https://github.com
 ## Setting up Community UI Application Locally
 see [Setting up Community UI Application Locally](https://github.com/openMF/community-app#mifosx-community-app)
 
+## Contribution Checklist
+see [Contribution Guidelines] https://github.com/openMF/mifosx/blob/develop/Contributing.md
+
 ## Troubleshooting Help
 
 ### BindException Errors
