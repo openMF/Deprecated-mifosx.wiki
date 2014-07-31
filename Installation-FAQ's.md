@@ -4,7 +4,8 @@
 1. [I am currently using MifosX 1.23 version as local installation and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 
 1. [I have installed MifosX locally in my machine. I run tomcat and got the following error,](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
- `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
+ 
+`SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
 java.io.IOException: Keystore was tampered with, or password was incorrect`
 
 # Unable to login to the Community App
