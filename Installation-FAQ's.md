@@ -3,7 +3,8 @@
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 1. [I am currently using MifosX 1.23 version as local installation and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 
-
+1. [I have installed MifosX locally in my machine. I run tomcat and got the following error.]
+![](c:\11.bmp)
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
 
