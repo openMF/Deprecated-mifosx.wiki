@@ -54,7 +54,7 @@ Re-running "gradle cleanEclipse eclipse" in the mifosng-provider directory and t
 You would also have to re-apply all project specific formatting preferences
 
 ###OutOfMemory Errors
-If you see a *java.lang.OutOfMemoryError: PermGen space* or *java.lang.OutOfMemoryError: Java heap space* memory error while using `gradle clean tomcatRunWar` for the first time. Try increasing your JVM settings in `gradle`. The -Xmx and -XX:MaxPermSize parameters affect overall memory allocation to the tomcat server.
+If you see a *java.lang.OutOfMemoryError: PermGen space* or *java.lang.OutOfMemoryError: Java heap space* memory error while using `gradlew clean tomcatRunWar` for the first time. Try increasing your JVM settings in `gradle`. The -Xmx and -XX:MaxPermSize parameters affect overall memory allocation to the tomcat server.
 
 Inside the `$GRADLE_HOME/gradle` or `%%GRADLE_HOME%%/gradle.bat` scripts adjust the `DEFAULT_JVM_OPTS=""` parameter with the following:
 `DEFAULT_JVM_OPTS="-Xdebug -Xrunjdwp:transport=dt_socket,address=8005,server=y,suspend=n -Xmx1024m -XX:MaxPermSize=512m"`
