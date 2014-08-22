@@ -11,7 +11,7 @@ java.io.IOException: Keystore was tampered with, or password was incorrect`](htt
 
 1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
 
-1. [I have started tomcat and within seconds it started throwing no errors. When I tried to login into MifosX with username and password and its showing invalid credentials. Please help] 
+1. [I have started tomcat and within seconds it started throwing no errors. When I tried to login into MifosX with username and password and its showing invalid credentials. Please help](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#invalid-credentials-cant-login-into-mifosx)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -106,6 +106,5 @@ While you are configuring mysql, you have run the following sql command, which h
 (Consider the following answer as the one of the possibility. There can be several reasons for invalid credentials, though you have entered correct username and password)
 
 It looks like mifosng-provider.war file hasn't run. Please cross verify and make sure that the war file is in tomcat/webapps folder.  
-
 
 
