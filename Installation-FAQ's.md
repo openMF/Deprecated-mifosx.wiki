@@ -9,7 +9,7 @@ java.io.IOException: Keystore was tampered with, or password was incorrect`](htt
  
 
 
-1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
+1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
