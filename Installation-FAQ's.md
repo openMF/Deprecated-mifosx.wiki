@@ -8,6 +8,8 @@
 `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
 java.io.IOException: Keystore was tampered with, or password was incorrect`
 
+1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came]
+
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
 
@@ -90,3 +92,9 @@ There are mainly two reasons for this error.(other reasons may exist)
 1. [I am currently using Mifos X 1.24 and unable to login to the Platform App.A dialog box pops up that says authentication required when I try to connect or I get an Error message that says:A username and password are being requested by https://localhost:8443. The site says: "Mifos Platform API".When I input my credentials i.e.,[root,mysql] then a "HTTP Status 401 - Bad credentials" message is displayed.I've observed that the mysql server 5.6.20 I'm using also doesn't allow me to connect using telnet(port=3306).It responds with ....mysql_native_password connection to host lost.Similarly I'm unable to login to the Community App.I get a message saying "Please try again, your credentials are not valid"]
 
 Solved: A friend pointed out to me that I was using incorrect credentials to log in vis a vis I should use mifos/password instead of the beguiling root/mysql.If you are new to Mifos it could be a bit tricky to figure it out as it is not mentioned in the install docs that come with the shipping for Mifos X 1.24.
+
+# Pre-existing clients,groups, centers, etc on first time start up of MifosX
+
+While you are configuring mysql, you have run the following sql command, which has loaded some pre-sample data
+
+  `mysql -uroot -pmysql mifostenant-default < database/migrations/sample_data/load_sample_data.sql`
