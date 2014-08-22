@@ -3,10 +3,11 @@
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 1. [I am currently using MifosX 1.23 version as local installation and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 
-1. [I have installed MifosX locally in my machine. I run tomcat and got the following error,](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
- 
+1. [I have installed MifosX locally in my machine. I run tomcat and got the following error,
 `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
-java.io.IOException: Keystore was tampered with, or password was incorrect`
+java.io.IOException: Keystore was tampered with, or password was incorrect`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
+ 
+
 
 1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
 
