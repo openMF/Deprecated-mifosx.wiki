@@ -113,7 +113,7 @@ It looks like mifosng-provider.war file hasn't run. Please cross verify and make
 
 # java.sql.SQLException: Access denied for user 'root'@'localhost
  (Consider the following answer as the one of the possibility.)
-You might have given either wrong username or password for mysql in server.xml file
+You might have given either wrong username or password for mysql in server.xml file.
 Please open server.xml file which is present in tomcat/conf folder and check the following 3 lines
   `url="jdbc:mysql://localhost:3306/mifosplatform-tenants"
    username="root"
