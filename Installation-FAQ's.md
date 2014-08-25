@@ -13,6 +13,10 @@ java.io.IOException: Keystore was tampered with, or password was incorrect`](htt
 
 1. [I have started tomcat and within seconds it started throwing no errors. When I tried to login into MifosX with username and password and its showing invalid credentials. Please help](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#invalid-credentials-cant-login-into-mifosx)
 
+1. [I started tomcat and the log file is showing the following error:
+     `java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
+        at com.mysql.jdbc.SQLError.createSQLException(SQLError.java:1073)`]
+
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
 
@@ -106,5 +110,16 @@ While you are configuring mysql, you have run the following sql command, which h
 (Consider the following answer as the one of the possibility. There can be several reasons for invalid credentials, though you have entered correct username and password)
 
 It looks like mifosng-provider.war file hasn't run. Please cross verify and make sure that the war file is in tomcat/webapps folder.  
+
+# java.sql.SQLException: Access denied for user 'root'@'localhost
+ (Consider the following answer as the one of the possibility.)
+You might have given either wrong username or password for mysql in server.xml file
+Please open server.xml file which is present in tomcat/conf folder and check the following 3 lines
+  `url="jdbc:mysql://localhost:3306/mifosplatform-tenants"
+   username="root"
+   password="mysql"`.
+
+Note that, The mifosplatform settings default to a mysql root user with username: root, password: mysql. 
+
 
 
