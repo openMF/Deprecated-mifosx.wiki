@@ -15,7 +15,7 @@ java.io.IOException: Keystore was tampered with, or password was incorrect`](htt
 
 1. [I started tomcat and the log file is showing the following error:
      `java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
-        at com.mysql.jdbc.SQLError.createSQLException(SQLError.java:1073)`]
+        at com.mysql.jdbc.SQLError.createSQLException(SQLError.java:1073)`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#javasqlsqlexception-access-denied-for-user-rootlocalhost)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -120,6 +120,5 @@ Please open server.xml file which is present in tomcat/conf folder and check the
    password="mysql"`.
 
 Note that, The mifosplatform settings default to a mysql root user with username: root, password: mysql. 
-
 
 
