@@ -26,7 +26,7 @@ Mifos X has support for hosting multiple tenants so we use two database schemas:
 ### Create schema/database named *mifosplatform-tenants*
 
     $ mysql -u root -pmysql
-    mysql> create database \`mifosplatform-tenants\`;
+    mysql> create database `mifosplatform-tenants`;
 
 Then run the following gradle command to create tables and fill it with data for connecting to the tenant db. All gradle commands should be executed from mifosng-provider directory.
 
@@ -34,7 +34,7 @@ Then run the following gradle command to create tables and fill it with data for
 
 ### Create schema/database named *mifostenant-default*
 
-> create database \`mifostenant-default\`;
+    mysql> create database `mifostenant-default`;
 
 You don't need to run any SQL scripts for this database. When you start MifosX tomcat server, it will auto upgrade your DB. Still, in case you would like to populate the DB from command line, you can execute the following gradle command from inside the mifosng-provider directory:
 
