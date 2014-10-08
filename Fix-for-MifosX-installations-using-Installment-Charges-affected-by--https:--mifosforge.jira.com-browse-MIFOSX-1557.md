@@ -4,7 +4,7 @@ Details of the issue can be found at https://mifosforge.jira.com/browse/MIFOSX-1
 
 # Delete Journal Entries created for the accruals of Charges configured with Advanced accounting rules
 
-> DELETE
+` DELETE
 FROM acc_gl_journal_entry
 WHERE `loan_transaction_id` IN (
 SELECT lt.id
@@ -13,7 +13,7 @@ JOIN m_product_loan lp ON lp.id=pm.product_id AND lp.accounting_type =3
 JOIN m_loan loan ON loan.product_id = pm.product_id
 JOIN m_loan_transaction lt ON lt.loan_id = loan.id AND lt.transaction_type_enum = 10
 WHERE pm.charge_id IS NOT NULL AND pm.product_type = 1
-GROUP BY lt.id);
+GROUP BY lt.id);`
 
 
 # Updates Derived Fields in Loan Repayment Schedule to NULL
