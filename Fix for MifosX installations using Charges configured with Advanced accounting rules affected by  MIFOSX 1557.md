@@ -1,4 +1,4 @@
-The supplied SQL scripts help resolve issues with accruals of Installment charges configured to use Advanced accounting rules in loan products using Accrual Accounting. 
+The supplied SQL scripts help resolve issues with accruals of charges configured to use Advanced accounting rules in loan products using Accrual Accounting. 
 
 Details of the issue can be found at https://mifosforge.jira.com/browse/MIFOSX-1557
 
