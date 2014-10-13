@@ -12,6 +12,7 @@ Note: To enable incremental compile like in Eclipse (File -> Settings -> Compile
 ### Apply Project preferences to IDEA
 
 Go to File -> Settings -> Plugins(on the left pane) -> Install JetBrains Plugin -> Eclipse Code Formatter.
+
 Go to File -> Settings -> Eclipse Code Formatter -> Select the "Use Eclipse Code Formatter" option and import the "Eclipse Java Formatter Config File" from [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing)
 
 ### Idea Shortcuts
