@@ -129,6 +129,6 @@ Read more here: https://help.github.com/articles/using-pull-requests
 
 or you can also **reset** your latest commits and re-commit as one as follows:
 
-`git reset HEAD~2`       ... reset last two commits (uncommits all changes in last two commits back to local changes)
+`git reset --soft HEAD~2 && git commit`       ... soft resets last two commits and commits them back (asks for new commit message)
 
-`git status` should show last two commits as uncommitted again, then simply re-commit `git commit -a -m "my commit message"`
+If one of the squashed commits have already been pushed to your remote repository, you need to do a git push origin remotebranchname --force.
