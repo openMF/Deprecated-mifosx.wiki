@@ -57,4 +57,5 @@ Apply/Save these changes and select the saved *launch configuration* from your d
 
 ### Eclipse Shortcuts
 
+https://www.catalysts.cc/en/wissenswertes/intellij-idea-and-eclipse-shortcuts/
 http://www.shortcutworld.com/en/win/Eclipse.html
