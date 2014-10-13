@@ -20,9 +20,9 @@ see [Gradle setup](https://github.com/openMF/mifosx/wiki/Gradle)
 
 see [Eclipse setup](https://github.com/openMF/mifosx/wiki/Eclipse)
 
-## IntellJ IDEA Setup
+## IntelliJ IDEA Setup
 
-see [IntelliJ Idea Setup](https://github.com/openMF/mifosx/wiki/IntellJ-IDEA-Setup)
+see [IntelliJ Idea Setup](https://github.com/openMF/mifosx/wiki/IntelliJ-IDEA-Setup)
 
 ## Database setup
 
