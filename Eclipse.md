@@ -54,3 +54,7 @@ On the debugger (see menu icon that looks like a bug/spider), choose *Debug conf
 1. In common tab, tick of dispay in favourites for *Debug*
 
 Apply/Save these changes and select the saved *launch configuration* from your debug menu to attach the debugger to the already running mifosx platform (if the platform isnt running you will get message from eclipse saying it cant attach to JVM etc)
+
+### Eclipse Shortcuts
+
+http://www.shortcutworld.com/en/win/Eclipse.html
