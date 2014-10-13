@@ -47,10 +47,12 @@ see [Running Integration Tests](https://github.com/openMF/mifosx/wiki/Running-In
 Is your first gradle task such as "cleanEclipse eclipse" or "war" or "tomcatRunWar" failing due to a slow/erratic net connection?
 
 Trust your net connection to work fine this time?
+
 Try `gradlew taskname --refresh-dependencies` OR delete your hidden gradle cache in your home to force redownload of the dependencies by deleting ~/.gradle/caches(Linux) or C:/Users/yourusername/.gradle/caches (Windows).
 
 Don't trust your net connection?
-[avoid downloading of 3rd party gradle jars from internet.](https://github.com/openMF/mifosx/wiki/Gradle#avoiding-download-of-gradle--3rd-party-jars-from-internet)
+
+[Avoid downloading of 3rd party gradle jars from internet.](https://github.com/openMF/mifosx/wiki/Gradle#avoiding-download-of-gradle--3rd-party-jars-from-internet)
 
 ### BindException Errors
 If you get the _java.net.BindException: Address already in use <null>:8080_ exception whilst running the gradle command inside the *mifosng-provider* directory, you may need to kill the process which is already using 8080 (`netstat -aon | grep 8080`).
