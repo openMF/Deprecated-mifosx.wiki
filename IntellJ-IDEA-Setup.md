@@ -1,4 +1,4 @@
-To setup IntelliJ IDEA as your IDE for MifosX, do the following:
+### Import project into IntelliJ IDEA : -
 
 1. Open command prompt / terminal.
 2. Go to folder **mifosng-provider**.
@@ -7,3 +7,15 @@ To setup IntelliJ IDEA as your IDE for MifosX, do the following:
 5. From Explorer/Finder open the file **mifosng-provider.ipr**
 
 Note: Ensure your project's JVM SDK is 1.7. 
+Note: To enable incremental compile like in Eclipse (File -> Settings -> Compiler(on the left pane) -> Select the "Make Project Automatically option")
+
+### Apply Project preferences to IDEA
+
+Go to File -> Settings -> Plugins(on the left pane) -> Install JetBrains Plugin -> Eclipse Code Formatter.
+Go to File -> Settings -> Eclipse Code Formatter -> Select the "Use Eclipse Code Formatter" option and import the "Eclipse Java Formatter Config File" from [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing)
+
+### Idea Shortcuts
+
+https://www.catalysts.cc/en/wissenswertes/intellij-idea-and-eclipse-shortcuts/
+http://www.jetbrains.com/idea/webhelp/keyboard-shortcuts-you-cannot-miss.html
+
