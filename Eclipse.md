@@ -6,7 +6,7 @@ Instructions for using eclipse for development on mifosx.
 
 * Move into the *mifosng-provider* directory.
 
-Execute the following: `./gradlew clean cleanEclipse eclipse`
+Execute the following: `./gradlew clean cleanEclipse eclipse`(Execute this task everytime you add new dependencies)
 
 when this finishes do `./gradlew clean war`
 
@@ -36,7 +36,7 @@ Import [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7X
 Right click on mifosng-provider project -> Properties -> Java Code Style
 
 1. Ensure the Active profile selected for "Clean Up" is "mifosxdevprofile" 
-2. Ensure the Active profile selected for "Formatter" is "mifosxdevprojectformatter" 
+2. Ensure the Active profile selected for "Formatter" is "mifosxdevprojectformatter" (Ctrl+Shift+F to format selected content or file / To format all files in package, Right click on package -> Source -> Format)
 
 *Note:* You may need to reset the Active profiles for "Clean Up" and "Formatter" every time you "Eclipsify"
 the application
