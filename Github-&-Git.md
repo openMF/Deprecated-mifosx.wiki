@@ -131,4 +131,4 @@ or you can also **reset** your latest commits and re-commit as one as follows:
 
 `git reset --soft HEAD~2 && git commit`       ... soft resets last two commits and commits them back (asks for new commit message)
 
-If one of the squashed commits have already been pushed to your remote repository, you need to do a git push origin remotebranchname --force.
+If one of the squashed commits have already been pushed to your remote repository, you need to do a `git push origin remotebranchname --force`.
