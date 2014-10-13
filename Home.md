@@ -44,7 +44,12 @@ see [Running Integration Tests](https://github.com/openMF/mifosx/wiki/Running-In
 ## Troubleshooting Help
 
 ### Gradle Build Error
-If you are running your first gradle task such as "cleanEclipse eclipse" or "war" or "tomcatRunWar" and the build is failing due to a slow/erratic net connection,   
+Is your first gradle task such as "cleanEclipse eclipse" or "war" or "tomcatRunWar" failing due to a slow/erratic net connection?
+
+Trust your net connection to work fine this time?
+Try `gradlew taskname --refresh-dependencies` OR delete your hidden gradle cache in your home to force redownload of the dependencies by deleting ~/.gradle/caches(Linux) or C:/Users/yourusername/.gradle/caches (Windows).
+
+Don't trust your net connection?
 [avoid downloading of 3rd party gradle jars from internet.](https://github.com/openMF/mifosx/wiki/Gradle#avoiding-download-of-gradle--3rd-party-jars-from-internet)
 
 ### BindException Errors
