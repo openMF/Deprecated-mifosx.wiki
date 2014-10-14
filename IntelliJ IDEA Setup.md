@@ -16,6 +16,10 @@ See full documentation -> https://github.com/krasa/EclipseCodeFormatter#instruct
 
 Go to File -> Settings -> Eclipse Code Formatter -> Select the "Use Eclipse Code Formatter" option and import the "Eclipse Java Formatter Config File" from [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing) (Use ctrl + alt + l to format your code)
 
+### Run/Debug Mifos X
+
+Run/Debug as Java application `ServerWithMariaDB4jApplication` to launch Mifos X with an embedded database (Separate installation of MySQL is not required) **OR** if you have installed MySQL in the previous step, run/debug `ServerApplication` as a Java application.
+
 ### Idea Shortcuts
 
 https://www.catalysts.cc/en/wissenswertes/intellij-idea-and-eclipse-shortcuts/
