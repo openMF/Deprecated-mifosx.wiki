@@ -38,7 +38,8 @@ see [IntelliJ Idea Setup](https://github.com/openMF/mifosx/wiki/IntelliJ-IDEA-Se
 
 ## Launching platform server locally from the command line
 
-(Not recommended as you can run/debug Mifos X as a Java application from within the IDE)
+(Not recommended as you can run/debug Mifos X as a Java application from within the IDE. See IDE setup step above.)
+
 see [Launching platform server locally from the command line](https://github.com/openMF/mifosx/wiki/Launching-platform-server-locally-from-the-command-line)
 
 ## Setting up Community UI Application Locally
