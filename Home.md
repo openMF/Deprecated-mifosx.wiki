@@ -22,6 +22,12 @@ see [Github-&-Git](https://github.com/openMF/mifosx/wiki/Github-&-Git)
 
 see [Gradle setup](https://github.com/openMF/mifosx/wiki/Gradle)
 
+## Database setup
+
+If you do not see yourself doing database intensive stuff, you can use an embedded database instead by skipping this step and going to the IDE setup step.
+
+see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup)
+
 ## Eclipse Setup
 
 see [Eclipse setup](https://github.com/openMF/mifosx/wiki/Eclipse)
@@ -29,10 +35,6 @@ see [Eclipse setup](https://github.com/openMF/mifosx/wiki/Eclipse)
 ## IntelliJ IDEA Setup
 
 see [IntelliJ Idea Setup](https://github.com/openMF/mifosx/wiki/IntelliJ-IDEA-Setup)
-
-## Database setup
-
-see [MySQL database setup](https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup)
 
 ## Launching platform server locally from the command line
 
