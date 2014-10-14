@@ -41,7 +41,12 @@ Right click on mifosng-provider project -> Properties -> Java Code Style
 *Note:* You may need to reset the Active profiles for "Clean Up" and "Formatter" every time you "Eclipsify"
 the application
 
-### Remote debugging through eclipse
+### Run/Debug Mifos X
+
+Run/Debug as Java application `ServerWithMariaDB4jApplication` to launch Mifos X with an embedded database (Separate installation of MySQL is not required) **OR** if you have installed MySQL in the previous step, run/debug `ServerApplication` as a Java application.
+
+### Remote debugging through eclipse 
+(Not recommended as default workflow is running the application through the IDE but useful for debugging if application is running remotely)
 
 On the debugger (see menu icon that looks like a bug/spider), choose *Debug configurations...*
 
