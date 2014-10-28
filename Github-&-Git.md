@@ -132,3 +132,9 @@ or you can also **reset** your latest commits and re-commit as one as follows:
 `git reset --soft HEAD~2 && git commit`       ... soft resets last two commits and commits them back (asks for new commit message)
 
 If one of the squashed commits have already been pushed to your remote repository, you need to do a `git push origin remotebranchname --force`.
+
+### Browsing Code in GitHub
+
+For highlighting all usages and click a variable or object to search for other instances in the same project, use [CodeNav](http://www.ianww.com/codenav/).
+
+To see IDE-like file browser tree, use [Octotree](https://chrome.google.com/webstore/detail/octotree/bkhaagjahfmjljalopjnoealnfndnagc) plugin.
