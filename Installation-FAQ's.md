@@ -104,19 +104,6 @@ While you are configuring mysql, you have run the following sql command, which h
 
   `mysql -uroot -pmysql mifostenant-default < database/migrations/sample_data/load_sample_data.sql`
 
-# Invalid Credentials, Can't login into MifosX
-(Consider the following answer as the one of the possibility. There can be several reasons for invalid credentials, though you have entered correct username and password)
-
-It looks like mifosng-provider.war file hasn't run. Please cross verify and make sure that the war file is in tomcat/webapps folder.  
-
-# java.sql.SQLException: Access denied for user 'root'@'localhost
- (Consider the following answer as the one of the possibility.)
-You might have given either wrong username or password for mysql in server.xml file.
-Please open server.xml file which is present in tomcat/conf folder and check the following 3 lines
-  `url="jdbc:mysql://localhost:3306/mifosplatform-tenants"
-   username="root"
-   password="mysql"`.
-
-Note that, The mifosplatform settings default to a mysql root user with username: root, password: mysql. 
+ 
 
 
