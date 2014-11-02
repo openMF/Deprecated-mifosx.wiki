@@ -7,13 +7,7 @@
 `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
 java.io.IOException: Keystore was tampered with, or password was incorrect`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
  
-1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
-
-1. [Tomcat says my credentials are invalid](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#invalid-credentials-cant-login-into-mifosx)
-
-1. [I started tomcat and the log file is showing the following error:
-     `java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
-        at com.mysql.jdbc.SQLError.createSQLException(SQLError.java:1073)`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#javasqlsqlexception-access-denied-for-user-rootlocalhost)
+1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/blob/master/INSTALL.md#223-load-mifostenant-default-schema-with-sample-data-optional)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -105,5 +99,4 @@ While you are configuring mysql, you have run the following sql command, which h
   `mysql -uroot -pmysql mifostenant-default < database/migrations/sample_data/load_sample_data.sql`
 
  
-
 
