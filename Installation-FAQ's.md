@@ -70,14 +70,9 @@ https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
 4) Restarting tomcat would take care of updating the database
 
 # Keystore file is tampered or Password is incorrect
-(Assuming you already know how to generate keystore file or if you don't know, please refer the following link,
-http://tomcat.apache.org/tomcat-7.0-doc/ssl-howto.html#Configuration)
-There are mainly two reasons for this error.(other reasons may exist)
+Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTALL.md#234-configure-for-ssl
 
-1) You have generated a .keystore file but you haven't set its right path in the server.xml file which is present in the \tomcat\conf. Most of the time, .keystore file is generated in your home directory or you can put it in some other directories too, but ensure that you have set the right path for .keystore file in server.xml file and also remember the password you've given while generating .keystore file.
-
-2)You might have given wrong password in the server.xml file, (ie "keystorepass")
-
+1) Ensure that server.xml is updated with the correct path to the Keystore
+2) Ensure that the right password has been supplied in server.xml
 
  
-
