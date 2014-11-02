@@ -68,7 +68,7 @@ Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTAL
 
 3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
 
-4) Restarting tomcat would take care of updating the database
+4) Restart tomcat ( this automatically updates the database for the latest release)
 
 # Adding custom reports
 Refer http://www.youtube.com/watch?v=tk7uyjAM37U
