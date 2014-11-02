@@ -64,20 +64,10 @@ https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
 
 # Upgrading MifosX To The Latest Version
 
-Please Go through the following steps:
-
-1) Download the latest version from the below link(Note that below link is showing the latest version MifosX 1.24, at this point of time)
-http://sourceforge.net/projects/mifos/files/Mifos%20X/
-
-It will be the zipped file and you need to unzip it in any required drive/folder.
-
-2) Please Delete the "mifosng-provider.war" file present in the tomcat/webapps folder and copy the new "mifosng-provider.war" file from downloaded latest MifosX  and paste it in tomcat/webapps folder.
-
-3) Please delete the "community-app" and "api-docs" folders from \tomcat\webapps\ROOT folder and copy the same folders from downloaded latest MifosX and paste them in tomcat\webapps\ROOT folder.
-
-4) Finally, delete the "mifosng-provider" folder present in the \tomcat\webapps folder and restart the tomcat Server. 
-
-That's it!! You'll be welcomed to the latest version of MifosX
+1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
+2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
+3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
+4) Restarting tomcat would take care of updating the database
 
 # Keystore file is tampered or Password is incorrect
 (Assuming you already know how to generate keystore file or if you don't know, please refer the following link,
@@ -88,15 +78,6 @@ There are mainly two reasons for this error.(other reasons may exist)
 
 2)You might have given wrong password in the server.xml file, (ie "keystorepass")
 
-1. [I am currently using Mifos X 1.24 and unable to login to the Platform App.A dialog box pops up that says authentication required when I try to connect or I get an Error message that says:A username and password are being requested by https://localhost:8443. The site says: "Mifos Platform API".When I input my credentials i.e.,[root,mysql] then a "HTTP Status 401 - Bad credentials" message is displayed.I've observed that the mysql server 5.6.20 I'm using also doesn't allow me to connect using telnet(port=3306).It responds with ....mysql_native_password connection to host lost.Similarly I'm unable to login to the Community App.I get a message saying "Please try again, your credentials are not valid"]
-
-Solved: A friend pointed out to me that I was using incorrect credentials to log in vis a vis I should use mifos/password instead of the beguiling root/mysql.If you are new to Mifos it could be a bit tricky to figure it out as it is not mentioned in the install docs that come with the shipping for Mifos X 1.24.
-
-# Pre-existing clients,groups, centers, etc on first time start up of MifosX
-
-While you are configuring mysql, you have run the following sql command, which has loaded some pre-sample data
-
-  `mysql -uroot -pmysql mifostenant-default < database/migrations/sample_data/load_sample_data.sql`
 
  
 
