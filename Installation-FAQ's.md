@@ -1,17 +1,17 @@
 1. [I am unable to login to the Community App Or I get an Error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
 1. [I encounter an out of Memory Error (the log file shows a message simmilar to "Exception in thread "http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
-1. [I am currently using MifosX 1.23 version as local installation and I want to upgrade it to the Mifos 1.24 version or any latest version available. What are the steps I have to take?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
+1. [I am currently using MifosX *.* version and am looking to upgrade to the latest version of Mifos. What are the steps I need to follow?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 
-1. [I have installed MifosX locally in my machine. I run tomcat and got the following error,
+1. [Error,
 `SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
 java.io.IOException: Keystore was tampered with, or password was incorrect`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
  
 
 
-1. [I have installed MifosX first time in my machine. When I started community-app I saw there were pre-existing clients, groups,centers, etc. How they came?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
+1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#pre-existing-clientsgroups-centers-etc-on-first-time-start-up-of-mifosx)
 
-1. [I have started tomcat and within seconds it started throwing no errors. When I tried to login into MifosX with username and password and its showing invalid credentials. Please help](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#invalid-credentials-cant-login-into-mifosx)
+1. [Tomcat says my credentials are invalid](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#invalid-credentials-cant-login-into-mifosx)
 
 1. [I started tomcat and the log file is showing the following error:
      `java.sql.SQLException: Access denied for user 'root'@'localhost' (using password: YES)
