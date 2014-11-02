@@ -1,11 +1,7 @@
 1. [I am unable to login to the Community App and get an error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
-1. [I encounter an out of Memory Error (the log file shows the error message java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
-1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 1. [How Do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
-1. [Error,
-`SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"]
-java.io.IOException: Keystore was tampered with, or password was incorrect`](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#keystore-file-is-tampered-or-password-is-incorrect)
 1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/blob/master/INSTALL.md#223-load-mifostenant-default-schema-with-sample-data-optional)
+1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -43,7 +39,7 @@ Verify the following
 * The table "tenants" in "mifosplatform-tenants" has a row for "mifostenant-default". If your database credentials are not "root" and  "mysql", update the same accordingly in this row
 * Verify that you have created a database called `mifostenant-default`
 
-# Out of Memory Error
+### Out of Memory Error
 
 If you see an error similar to 
 `http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space`
@@ -52,6 +48,26 @@ you would have to increase the permgen space for tomcat. There are a number fo w
 
 Ex:  JAVA_OPTS = -Xms1024M -Xmx1024M -XX:MaxPermSize=256m
 
+### Keystore file is tampered or Password is incorrect
+
+If you see and error similar to
+
+`SEVERE: Failed to initialize end point associated with ProtocolHandler ["http-bio-8443"] java.io.IOException: Keystore was tampered with, or password was incorrect`
+
+Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTALL.md#234-configure-for-ssl
+
+1) Ensure that server.xml is updated with the correct path to the Keystore
+
+2) Ensure that the right password has been supplied in server.xml
+
+# Upgrading an existing installation of MifosX
+
+1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
+2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
+3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
+4) Restarting tomcat would take care of updating the database
+
+
 # Adding custom reports
 Refer http://www.youtube.com/watch?v=tk7uyjAM37U
 Or
@@ -59,18 +75,4 @@ https://www.youtube.com/watch?v=JgTJCiyOsIQ
 or 
 You can refer the following link
 https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
-
-# Upgrading MifosX To The Latest Version
-
-1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
-2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
-3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
-4) Restarting tomcat would take care of updating the database
-
-# Keystore file is tampered or Password is incorrect
-Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTALL.md#234-configure-for-ssl
-
-1) Ensure that server.xml is updated with the correct path to the Keystore
-2) Ensure that the right password has been supplied in server.xml
-
  
