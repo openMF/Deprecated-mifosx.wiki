@@ -1,4 +1,4 @@
-1. [I am unable to login to the Community App Or I get an Error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
+1. [I am unable to login to the Community App and get an error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
 1. [I encounter an out of Memory Error (the log file shows a message simmilar to "Exception in thread "http-bio-8443-exec-9" java.lang.OutOfMemoryError: PermGen space")](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#out-of-memory-error)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 1. [I am currently using MifosX *.* version and am looking to upgrade to the latest version of Mifos. What are the steps I need to follow?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
