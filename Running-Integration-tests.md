@@ -4,4 +4,4 @@ Open up a terminal/command prompt.
 
 On terminal, move into the mifosng-provider directory and execute
 
-`./gradlew clean tomcatRunWar`
+`./gradlew clean integrationTest`
