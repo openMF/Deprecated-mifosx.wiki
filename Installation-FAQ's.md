@@ -1,5 +1,5 @@
 1. [I am unable to login to the Community App and get an error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
-1. [How do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
+1. [How do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-an-existing-installation-of-mifosx)
 1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/blob/master/INSTALL.md#223-load-mifostenant-default-schema-with-sample-data-optional)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 
