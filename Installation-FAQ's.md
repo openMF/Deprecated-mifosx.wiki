@@ -1,5 +1,5 @@
 1. [I am unable to login to the Community App and get an error message saying "Please try again, your credentials are not valid"](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#unable-to-login-to-the-community-app)
-1. [How Do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
+1. [How do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-mifosx-to-the-latest-version)
 1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/blob/master/INSTALL.md#223-load-mifostenant-default-schema-with-sample-data-optional)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
 
@@ -25,7 +25,7 @@ Verify the following
 
 * [MySQL connection are correctly updated in server.xml of tomcat](https://github.com/openMF/mifosx/blob/develop/INSTALL.md#235-update-tomcat-configuration-files-for-ssl-compression-and-jndi-connection-to-mysql)
 
-If you see and error similar to
+If you find an error similar to
 `Exception sending context initialized event to listener instance of class org.sp
 ringframework.web.context.ContextLoaderListener
 org.springframework.beans.factory.BeanCreationException: Error creating bean wit
@@ -63,10 +63,12 @@ Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTAL
 # Upgrading an existing installation of MifosX
 
 1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
-2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
-3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
-4) Restarting tomcat would take care of updating the database
 
+2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
+
+3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
+
+4) Restarting tomcat would take care of updating the database
 
 # Adding custom reports
 Refer http://www.youtube.com/watch?v=tk7uyjAM37U
