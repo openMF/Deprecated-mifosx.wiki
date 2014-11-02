@@ -64,9 +64,9 @@ Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTAL
 
 1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
 
-2) Delete "mifosng-provider.war" and "mifosng-provider" from tomcat/webapps folder and copy the new "mifosng-provider.war" from the release downloaded earlier.
+2) Delete "mifosng-provider.war" and "mifosng-provider" folder from tomcat/webapps and replace them with the latest copy of "mifosng-provider.war" from the release downloaded in the previous step.
 
-3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT replace the same with the latest versions from the release downloaded earlier.
+3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT and replace the same with the latest versions from the release downloaded earlier.
 
 If you are updating from version 1.24.0 or lower, follow the special instructions at https://github.com/openMF/mifosx/blob/develop/INSTALL.md#2221-special-instructions-for-those-upgrading-from-version-124-or-lower
 
