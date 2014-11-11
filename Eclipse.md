@@ -33,7 +33,7 @@ http://dist.springsource.com/release/TOOLS/gradle
 
 ### Apply Project preferences to Eclipse
 
-Import [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing) to Eclipse using  File->Import->General->Preferences on Eclipse
+Import MifosX Eclipse Preferences from /mifosx/config/mifosxdev-eclipse-preferences.epf to Eclipse using  File->Import->General->Preferences on Eclipse
 
 Right click on mifosng-provider project -> Properties -> Java Code Style
 
