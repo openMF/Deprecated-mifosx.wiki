@@ -6,3 +6,4 @@ Having a large number of open pull requests that cannot be merged in the immedia
 * Associate offices to Loan Products : https://github.com/openMF/mifosx/pull/765 and https://github.com/openMF/community-app/pull/789
 * Mandatory charges : https://github.com/openMF/mifosx/pull/879 and https://github.com/openMF/community-app/pull/899
 * Support for intro JS in the community app : https://github.com/openMF/community-app/pull/852
+* Account number formats: https://github.com/openMF/mifosx/pull/941
