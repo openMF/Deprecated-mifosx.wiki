@@ -12,7 +12,7 @@ Use ./gradlew in Linux to execute script from current directory.
 **For users/non-developers** : -
 
 1. Change directory to mifosx/mifosng-provider using command prompt/shell and execute 
-   Windows - `gradlew clean war` / Linux - `./gradlew clean war`.
+   Windows - `gradlew -Penv=dev clean war` / Linux - `./gradlew -Penv=dev clean war`.
 2. Change directory to mifosx/mifosng-provider/build/libs and execute
 `java -jar mifosng-provider.war` (This launches the war with an
 embedded database so separate installation of MySQL is not required).
