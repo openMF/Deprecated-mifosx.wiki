@@ -17,9 +17,9 @@ Use ./gradlew in Linux to execute script from current directory.
 `java -jar mifosng-provider.war` (This launches the war with an
 embedded database so separate installation of MySQL is not required).
 
-If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
+If all has gone well, the platform should be available at: [https://localhost:8443/novobank-core/api/v1/offices?tenantIdentifier=default](https://localhost:8443/novobank-core/api/v1/offices?tenantIdentifier=default)
 
-To setup the front-end application, see [Setting up Community UI Application Locally](https://github.com/openMF/community-app#mifosx-community-app).
+To setup the front-end application, see [Setting up Community UI Application Locally](https://github.com/khoslalabs/novoloan_web_gui#novoloan_web_gui).
 
 **For developers** : -
 
@@ -28,9 +28,8 @@ import it into Eclipse (File -> Import -> General -> Existing projects into work
 
 2. Run `ServerWithMariaDB4jApplication` to launch Mifos X with an
 embedded database (Separate installation of MySQL is not required) **OR**
-install and setup MySQL(https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup)
-and run `ServerApplication`. 
+install and setup MySQL(https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup), create db novobank, novobank-tenants and activiti and run `ServerApplication`.
 
-If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default)
+If all has gone well, the platform should be available at: [https://localhost:8443/mifosng-provider/api/v1/offices?tenantIdentifier=default](https://localhost:8443/novobank-core/api/v1/offices?tenantIdentifier=default)
 
-To setup the front-end application, see [Setting up Community UI Application Locally](https://github.com/openMF/community-app#mifosx-community-app).
+To setup the front-end application, see [Setting up Community UI Application Locally](https://github.com/khoslalabs/novoloan_web_gui#novoloan_web_gui).
