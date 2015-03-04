@@ -8,7 +8,7 @@ The following steps walk you through the process of setting up MifosX directly o
 
 You can also choose to use our Vagrant VM instead, instructions at : [MifosX Vagrant VM](https://github.com/openMF/mifosx/wiki/MifosX-Vagrant-Box-Setup)
 
-## Quickstart Guide
+##  [Optional] Quickstart Guide
 
 To get up and running fast, see [Quickstart Guide](https://github.com/openMF/mifosx/wiki/Quickstart-Guide).
 
