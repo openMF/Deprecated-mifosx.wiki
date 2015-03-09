@@ -23,10 +23,9 @@ To setup the front-end application, see [Setting up Community UI Application Loc
 
 **For developers** : -
 
-1. Eclipse users - execute `gradlew cleanEclipse eclipse` and
-import it into Eclipse (File -> Import -> General -> Existing projects into workspace) OR IntelliJ IDEA users - execute `gradlew idea` and import it into IDEA (File -> Import Project -> mifosng-provider.ipr)
+1. Eclipse users - execute `gradlew -Penv=dev cleanEclipse eclipse` and import it into Eclipse (File -> Import -> General -> Existing projects into workspace) OR IntelliJ IDEA users - execute `gradlew idea` and import it into IDEA (File -> Import Project -> mifosng-provider.ipr).  Note that the -Penv=dev downloads and enables the embedded database MariaDB4j dev support. 
 
-2. Run `ServerWithMariaDB4jApplication` to launch Mifos X with an
+3. Run `ServerWithMariaDB4jApplication` to launch Mifos X with an
 embedded database (Separate installation of MySQL is not required) **OR**
 install and setup MySQL(https://github.com/openMF/mifosx/wiki/MySQL-Database-Setup) and run `ServerApplication`.
 
