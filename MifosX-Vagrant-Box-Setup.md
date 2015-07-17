@@ -1,6 +1,9 @@
 You have the option of setting up all MifosX codebase on your local machine, or use a pre-created Vagrant VM Box which has all softwares pre-installed inside it (like npm, bower, java, mysql, etc). 
 
-If you want to try the vagrant box, here are the steps: 
+If you want to try the vagrant box, here are the steps:
+
+UPDATE: Currently there is a fresh Vagrant box with instructions at:
+ https://mifosforge.jira.com/wiki/display/MDZ/Quick+Developer+Box+VM+Setup 
 
 1. Install [Virtual Box](https://www.virtualbox.org/).
 2. Install [Vagrant](http://www.vagrantup.com/). (might need ruby).
