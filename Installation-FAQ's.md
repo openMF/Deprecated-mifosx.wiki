@@ -2,7 +2,7 @@
 1. [How do I upgrade my existing Mifosx Installation to the latest version?](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#upgrading-an-existing-installation-of-mifosx)
 1. [How do I load sample data for testing out Mifos X?](https://github.com/openMF/mifosx/blob/master/INSTALL.md#223-load-mifostenant-default-schema-with-sample-data-optional)
 1. [How do I add custom reports to MifosX](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#adding-custom-reports)
-1. [Flyway upgrade failed, how do I debug the same] 
+1. [Flyway upgrade failed, how do I debug the same](https://github.com/openMF/mifosx/wiki/Installation-FAQ's#debug-flyway-upgrade-failure)
 
 # Unable to login to the Community App
 This error is usually encountered when the MifosX platform server you are trying to connect to is not available or you are trying to connect with Invalid Credentials
@@ -82,7 +82,7 @@ or
 You can refer the following link
 https://hackpad.com/Mifos-X-Reporting-Training-zlXGVQerbOv
 
-#Debug Flyway upgrade failure
+# Debug Flyway upgrade failure
 
 Refer thread at https://groups.google.com/d/msg/mifosdeveloper/coFu1xfq3ys/fipLdXkFrcwJ
  
