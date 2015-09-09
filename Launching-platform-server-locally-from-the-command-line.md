@@ -17,6 +17,14 @@ For client applications built on top of the platform see:
 1. Community UI Application https://github.com/openMF/community-app
 2. Individual Lending Client Application https://github.com/openMF/mifosx-community-apps/wiki
 
+#### Choosing Authentication Mechanism
+
+The Platform used Basic Authentication by default. For enabling Oauth 2, add the environment variable "-Psecurity=oauth" to the gradle build
+
+Ex:
+
+`./gradlew clean tomcatRunWar -Psecurity=oauth `
+
 
 ### Out Of Memory Error or Perm Gen Error
 If you get an OutOfMemory Error, or a Perm Gen Error, then you can increate the JVM memory, and Perm Gen memory settings. In **gradle.properties** file (inside mifosng-provider folder), make an entry:
