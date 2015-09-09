@@ -19,7 +19,7 @@ For client applications built on top of the platform see:
 
 #### Choosing Authentication Mechanism
 
-The Platform used Basic Authentication by default. For enabling Oauth 2, add the environment variable "-Psecurity=oauth" to the gradle build
+The Platform uses Basic Authentication by default. For enabling Oauth 2, add the environment variable "-Psecurity=oauth" to the gradle build
 
 Ex:
 
