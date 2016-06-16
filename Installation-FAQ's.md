@@ -65,7 +65,7 @@ Double check steps listed in https://github.com/openMF/mifosx/blob/master/INSTAL
 
 1) Download the latest version from http://sourceforge.net/projects/mifos/files/latest/download?source=files and unzip its contents
 
-2) Delete "fineract-provider.war"(Note:If your using Version 15.12.2.RELEASE and below the file name will be mifosng-provider.war) and "fineract-provider" folder from tomcat/webapps and replace them with the latest copy of "fineract-provider.war" from the release downloaded in the previous step.
+2) Delete "fineract-provider.war"(Note:If your using Version 15.12.2.RELEASE and below the file name will be mifosng-provider.war) and "fineract-provider"(Note:In Version 15.12.2.RELEASE and below the folder name will be mifosng-provider) folder from tomcat/webapps and replace them with the latest copy of "fineract-provider.war" from the release downloaded in the previous step.
 
 3) Delete "community-app" and "api-docs" folders from \tomcat\webapps\ROOT and replace the same with the latest versions from the release downloaded earlier.
 
