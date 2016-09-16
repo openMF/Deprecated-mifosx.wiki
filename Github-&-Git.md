@@ -99,7 +99,7 @@ There will be development changes to the openMF/mifosx almost every day for the 
 
 To pull in *upstream* changes from repository you forked:
 
-`git checkout develop`  ... to make sure you are on the develop branch
+`git checkout 'develop'  ... to make sure you are on the develop branch
 
 `git fetch upstream`    ...fetches changes from upstream respository but does not merge/rebase them
 
