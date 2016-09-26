@@ -1,8 +1,9 @@
 # **Observations**
 
 1. [MIFOSX-1894] - Cashier Transaction Summary Pentaho Report Staging Server Notes:
-* View report not in roles/permissions list.  Must be able to check allow view to enable teller/cashier to view their own totals.   https://staging.openmf.org/#/admin/viewrole/3
-* Notes regarding the actual report can be found in Jira MifosX-1894
+    * View report not in roles/permissions list.  Must be able to check allow view to enable teller/cashier to 
+    view their own totals. https://staging.openmf.org/#/admin/viewrole/3
+    * Notes regarding the actual report can be found in Jira MifosX-1894
 
 2. [MIFOSX-2784] Including all transactions in Teller Cashier transaction list Notes:
     * This is also Fineract-203. This was pushed from MifosX to Fineract Jira
