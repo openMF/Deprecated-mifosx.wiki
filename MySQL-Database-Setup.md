@@ -11,7 +11,7 @@ Please first check if your MySql (or MariaDB) 'root' user has the default 'mysql
 
 **Note:** For quick development, unless it's already the case, it is recommended that you change your MySQL 'root' user password to 'mysql'. For doing that you need to fire the following command:
 
-    $ mysqladmin -u root -p 'oldpassword' password newpassword
+    $ mysqladmin -u root -p'oldpassword' password newpassword
 
 **OR (If you don't have any password already for Root login as Root then follow the instructions)**
 
