@@ -13,6 +13,8 @@ Note: To enable incremental compile like in Eclipse (File -> Settings -> Compile
 
 Go to File -> Settings -> Plugins(on the left pane) -> Install JetBrains Plugin -> Eclipse Code Formatter.
 See full documentation -> https://github.com/krasa/EclipseCodeFormatter#instructions
+or download plugin from this page https://plugins.jetbrains.com/plugin/6546-eclipse-code-formatter
+
 
 Go to File -> Settings -> Eclipse Code Formatter -> Select the "Use Eclipse Code Formatter" option and import the "Eclipse Java Formatter Config File" from [MifosX Eclipse Preferences](https://docs.google.com/file/d/0B9dBOJINVE7XcmZXV0dQQWNyS2c/edit?usp=sharing) (Use ctrl + alt + l to format your code)
 
